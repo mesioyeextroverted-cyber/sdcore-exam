@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 1,
+    "chapter": 1,
+    "source_question_id": 201,
+    "front": "What structures and functions are associated with the dermis?",
+    "back": "The dermis contains collagen, elastin, blood vessels, nerve endings, hair follicles, and glands. Its connective tissue gives skin strength and elasticity.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 2,
+    "chapter": 1,
+    "source_question_id": 431,
+    "front": "How does the dermis differ from the epidermis?",
+    "back": "The epidermis is the outer, avascular barrier. Beneath it, the dermis contains connective tissue, vessels, nerves, and skin appendages.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 3,
+    "chapter": 1,
+    "source_question_id": 151,
+    "front": "Why do skin layers matter when planning the depth of a procedure?",
+    "back": "Different layers contain different structures. Knowing the tissue depth helps anticipate vessels, nerves, and the support needed for closure.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 4,
+    "chapter": 1,
+    "source_question_id": 344,
+    "front": "Which skin cells produce melanin, and where are they located?",
+    "back": "Melanocytes produce melanin and are found mainly in the basal layer of the epidermis. They transfer melanin-containing granules to keratinocytes.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 5,
+    "chapter": 1,
+    "source_question_id": 1,
+    "front": "Which facial nerve branch can be injured during temple surgery and weaken brow elevation?",
+    "back": "The temporal branch of the facial nerve (cranial nerve VII) supplies the frontalis muscle. Injury can weaken eyebrow elevation on the affected side.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 6,
+    "chapter": 3,
+    "source_question_id": 174,
+    "front": "Why might local anesthetic be placed at more than one tissue depth during a skin procedure?",
+    "back": "Different tissue planes may need anesthesia. The clinician chooses the injection sites and technique to fit the target area, procedure, and patient.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 7,
+    "chapter": 1,
+    "source_question_id": 331,
+    "front": "Why should a surgeon consider the skin, dermis, and subcutaneous tissue before treating a surface lesion?",
+    "back": "A surface lesion may lie above important deeper structures. Understanding the tissue planes helps estimate depth, identify structures at risk, and plan closure.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 8,
+    "chapter": 1,
+    "source_question_id": 372,
+    "front": "What structure forms the interface between the epidermis and dermis?",
+    "back": "The dermal-epidermal junction, including the basement membrane zone, forms this interface and helps attach the two layers.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 9,
+    "chapter": 1,
+    "source_question_id": 410,
+    "front": "What is the main barrier function of the epidermis?",
+    "back": "The epidermis protects against environmental exposure and helps limit water loss from the body.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 10,
+    "chapter": 1,
+    "source_question_id": 531,
+    "front": "Which skin layer contains most hair follicles and sebaceous glands?",
+    "back": "Most hair follicles and sebaceous glands are located in the dermis, although their structures connect toward the skin surface.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 11,
+    "chapter": 1,
+    "source_question_id": 561,
+    "front": "Why is knowledge of cutaneous nerve anatomy important before a skin procedure?",
+    "back": "Knowing where nerves run helps the clinician plan the procedure and reduce the risk of avoidable sensory or motor injury.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 12,
+    "chapter": 1,
+    "source_question_id": 570,
+    "front": "How does the dermis generally compare with the epidermis in thickness and contents?",
+    "back": "The dermis is generally thicker than the epidermis. It contains connective tissue, blood vessels, nerve endings, and skin appendages.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 13,
+    "chapter": 1,
+    "source_question_id": 661,
+    "front": "What does the basement membrane zone do at the epidermal-dermal boundary?",
+    "back": "It forms an interface between the epidermis and dermis and helps attach these layers.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 14,
+    "chapter": 1,
+    "source_question_id": 771,
+    "front": "Which skin layer forms the outer surface and helps prevent water loss?",
+    "back": "The epidermis forms the outer skin barrier. It helps limit water loss and protect the body from environmental exposure.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 15,
+    "chapter": 1,
+    "source_question_id": 821,
+    "front": "Where are the blood vessels that nourish the epidermis?",
+    "back": "The epidermis has no blood vessels of its own. Vessels in the dermis support it by diffusion of nutrients.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 16,
+    "chapter": 1,
+    "source_question_id": 972,
+    "front": "What are two roles of lymphatic vessels in the dermis?",
+    "back": "Dermal lymphatics help maintain fluid balance and transport immune cells and material through the lymphatic system.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 17,
+    "chapter": 1,
+    "source_question_id": 992,
+    "front": "How does the avascular epidermis receive nutrients?",
+    "back": "Nutrients diffuse upward from blood vessels in the underlying dermis to support the epidermis.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 18,
+    "chapter": 1,
+    "source_question_id": 11,
+    "front": "Which facial nerve branch can cause lower-lip weakness if injured near the mandible?",
+    "back": "The marginal mandibular branch of the facial nerve supplies muscles that move the lower lip. Injury can cause lower-lip asymmetry.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 19,
+    "chapter": 1,
+    "source_question_id": 31,
+    "front": "Why can blood spread beneath the scalp after a scalp wound?",
+    "back": "The loose areolar tissue layer allows blood to spread beneath the scalp. Dense connective tissue also tethers vessels and can make bleeding brisk.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 20,
+    "chapter": 1,
+    "source_question_id": 141,
+    "front": "Why can a small cutaneous vessel cause noticeable bleeding when injured?",
+    "back": "The skin has a rich vascular network, so even a small vessel can bleed noticeably when cut.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 21,
+    "chapter": 1,
+    "source_question_id": 181,
+    "front": "Which nerves carry most facial skin sensation, and which nerve controls facial expression?",
+    "back": "The trigeminal nerve (cranial nerve V) carries most facial sensation. The facial nerve (cranial nerve VII) controls the muscles of facial expression.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 22,
+    "chapter": 1,
+    "source_question_id": 217,
+    "front": "How do sensory nerves differ from motor nerves?",
+    "back": "Sensory nerves carry information such as touch and pain. Motor nerves activate muscles, including the muscles that produce facial expression.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 23,
+    "chapter": 1,
+    "source_question_id": 232,
+    "front": "Why can the area of numbness after a facial nerve injury vary between people?",
+    "back": "Sensory nerve territories can overlap, and individual branching patterns vary. A sensory change should be matched to the affected region and assessed clinically.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 24,
+    "chapter": 1,
+    "source_question_id": 245,
+    "front": "Why may scalp wounds bleed briskly and allow blood to spread into nearby tissue?",
+    "back": "Dense connective tissue can tether scalp vessels and limit their retraction after injury. The loose areolar layer can let blood spread beneath the scalp.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 25,
+    "chapter": 1,
+    "source_question_id": 251,
+    "front": "Why can bleeding continue from a scalp wound after the edges are brought together?",
+    "back": "The scalp has a dense blood supply, and connective tissue can keep cut vessels from retracting. Careful hemostasis is needed to control the bleeding.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 26,
+    "chapter": 1,
+    "source_question_id": 271,
+    "front": "How can connective tissue affect bleeding from a cutaneous vessel?",
+    "back": "Connective tissue may tether a vessel and limit its ability to retract after it is cut, allowing bleeding to continue.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 27,
+    "chapter": 1,
+    "source_question_id": 302,
+    "front": "How can ultraviolet exposure affect melanin production in the skin?",
+    "back": "Ultraviolet exposure can stimulate melanocytes to produce more melanin, which may make pigmentation appear darker.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 28,
+    "chapter": 1,
+    "source_question_id": 311,
+    "front": "Why may a cut vessel remain open instead of retracting into the surrounding tissue?",
+    "back": "Connective tissue can tether some cutaneous vessels and limit their retraction after injury.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 29,
+    "chapter": 1,
+    "source_question_id": 321,
+    "front": "What is the difference between sensory and motor nerves in the face?",
+    "back": "Sensory branches carry information such as touch and pain; motor branches activate facial muscles. The trigeminal nerve carries most facial sensation, while the facial nerve controls expression.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 30,
+    "chapter": 1,
+    "source_question_id": 413,
+    "front": "How does the epidermis receive nutrients despite having no blood vessels?",
+    "back": "The epidermis is avascular. Nutrients diffuse from blood vessels in the underlying dermis.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 31,
+    "chapter": 1,
+    "source_question_id": 423,
+    "front": "What do sebaceous glands produce, and where do they usually release it?",
+    "back": "Sebaceous glands produce sebum, an oily substance. They commonly release it into a hair follicle.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 32,
+    "chapter": 1,
+    "source_question_id": 481,
+    "front": "Which cranial nerve carries most sensation from the face?",
+    "back": "The trigeminal nerve, cranial nerve V, carries most cutaneous sensation from the face through its ophthalmic, maxillary, and mandibular divisions.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 33,
+    "chapter": 1,
+    "source_question_id": 491,
+    "front": "Which epidermal layer contains actively dividing keratinocytes?",
+    "back": "The stratum basale is the deepest epidermal layer and contains keratinocytes that divide to replenish cells moving toward the surface.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 34,
+    "chapter": 1,
+    "source_question_id": 520,
+    "front": "Which epidermal layer contains the flattened, mature cells at the skin surface?",
+    "back": "The stratum corneum is the outermost epidermal layer. It contains flattened corneocytes that are gradually shed.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 35,
+    "chapter": 1,
+    "source_question_id": 530,
+    "front": "Does the epidermis contain blood vessels?",
+    "back": "No. The epidermis is avascular; blood vessels in the dermis supply nutrients by diffusion, and dermal vessels are the source of bleeding from deeper tissue.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 36,
+    "chapter": 1,
+    "source_question_id": 571,
+    "front": "Where do eccrine sweat ducts open?",
+    "back": "Eccrine ducts open directly onto the skin surface and release watery sweat.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 37,
+    "chapter": 1,
+    "source_question_id": 621,
+    "front": "How are dermal blood vessels arranged at different depths?",
+    "back": "Dermal vessels form networks at more than one depth, including superficial capillary loops and deeper vascular plexuses. The epidermis receives nutrients from the superficial dermal circulation.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 38,
+    "chapter": 1,
+    "source_question_id": 731,
+    "front": "Which cells make melanin and transfer it to keratinocytes?",
+    "back": "Melanocytes synthesize melanin and transfer melanin-containing granules to surrounding keratinocytes.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 39,
+    "chapter": 1,
+    "source_question_id": 751,
+    "front": "Which epidermal layer contains cells that flatten and shed from the surface?",
+    "back": "The stratum corneum is the outermost epidermal layer. Its flattened corneocytes are gradually shed.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 40,
+    "chapter": 1,
+    "source_question_id": 801,
+    "front": "What tissue lies immediately beneath the dermis?",
+    "back": "Subcutaneous tissue, also called the hypodermis, lies beneath the dermis. Its thickness and contents vary by body region.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 41,
+    "chapter": 1,
+    "source_question_id": 811,
+    "front": "What do eccrine glands produce, and what role does their secretion play?",
+    "back": "Eccrine glands produce watery sweat that reaches the skin surface and helps regulate body temperature.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 42,
+    "chapter": 1,
+    "source_question_id": 820,
+    "front": "Why should nearby nerves and vessels be identified before a deeper procedure?",
+    "back": "Their location and depth can affect procedural risk and planning. Anatomy varies by site and person, so landmarks guide assessment but do not guarantee a safe plane.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 43,
+    "chapter": 1,
+    "source_question_id": 831,
+    "front": "Which cells produce most of the keratin in the epidermis?",
+    "back": "Keratinocytes are the main epidermal cells and produce most of the skin’s keratin, which helps support the outer barrier.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 44,
+    "chapter": 1,
+    "source_question_id": 833,
+    "front": "Which skin layer contains most of the collagen that gives skin tensile strength?",
+    "back": "The dermis contains collagen-rich connective tissue. This tissue contributes to the skin’s strength and response to tension.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 45,
+    "chapter": 1,
+    "source_question_id": 873,
+    "front": "How can injury to the dermis affect the appearance of a scar?",
+    "back": "Dermal injury can disrupt normal tissue architecture. Healing replaces some of that structure with collagen-rich scar tissue, which can change the scar’s appearance.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 46,
+    "chapter": 1,
+    "source_question_id": 892,
+    "front": "What does it mean to say that the epidermis is avascular?",
+    "back": "It means the epidermis has no blood vessels. It receives nutrients by diffusion from vessels in the dermis.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 47,
+    "chapter": 1,
+    "source_question_id": 893,
+    "front": "What sensations can cutaneous sensory nerve endings detect?",
+    "back": "They can detect sensations such as touch and pain. Facial sensory nerves may also carry temperature information.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 48,
+    "chapter": 1,
+    "source_question_id": 894,
+    "front": "What is a hair follicle, and where does it extend?",
+    "back": "A hair follicle is an epidermal appendage that extends into deeper skin and produces and anchors a hair shaft.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 49,
+    "chapter": 1,
+    "source_question_id": 902,
+    "front": "What structure forms the boundary between the epidermis and dermis?",
+    "back": "The basement membrane zone lies at the epidermal-dermal interface and helps attach the two skin layers.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 50,
+    "chapter": 1,
+    "source_question_id": 904,
+    "front": "How do dermal blood vessels support nearby skin tissue?",
+    "back": "Dermal vessels supply oxygen and nutrients to nearby tissue. Nutrients also diffuse from the dermis to the avascular epidermis.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 51,
+    "chapter": 2,
+    "source_question_id": 4,
+    "front": "Why is this ear cutaneous squamous cell carcinoma considered high risk?",
+    "back": "The ear is a high-risk site, and immunosuppression, poor differentiation, and perineural invasion add concern. These findings call for risk-based definitive management and appropriate follow-up; they do not by themselves specify one treatment.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 52,
+    "chapter": 2,
+    "source_question_id": 14,
+    "front": "Does every basal cell carcinoma require Mohs surgery?",
+    "back": "No. Treatment depends on the tumor’s site, size, borders, histology, recurrence, and patient factors. A small, well-defined, low-risk tumor on the trunk may have other guideline-supported options.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 53,
+    "chapter": 2,
+    "source_question_id": 16,
+    "front": "Which pathology findings can raise risk in invasive cutaneous squamous cell carcinoma?",
+    "back": "Perineural invasion and deeper extension can raise risk and affect further assessment and treatment planning. The report should include these details when they can be determined.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 54,
+    "chapter": 2,
+    "source_question_id": 48,
+    "front": "How do deep invasion and immunosuppression affect planning for cutaneous squamous cell carcinoma?",
+    "back": "Both can increase concern and influence risk assessment, treatment, and follow-up. Apply current guidance to the full tumor and patient picture.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 55,
+    "chapter": 2,
+    "source_question_id": 68,
+    "front": "Why is tumor size alone not enough to assess cutaneous squamous cell carcinoma risk?",
+    "back": "Risk also depends on depth, differentiation, perineural or lymphovascular invasion, site, recurrence, and patient factors such as immunosuppression.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 56,
+    "chapter": 2,
+    "source_question_id": 122,
+    "front": "What does a nodular pattern in basal cell carcinoma tell you about the tumor’s behavior?",
+    "back": "It describes the tumor’s growth pattern, but does not make the cancer harmless. Basal cell carcinoma can grow into and damage nearby tissue; metastasis is uncommon.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 57,
+    "chapter": 2,
+    "source_question_id": 233,
+    "front": "Why do poor differentiation and deep invasion matter in cutaneous squamous cell carcinoma?",
+    "back": "They are adverse risk features that can affect assessment and follow-up even after the visible tumor has been removed.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 58,
+    "chapter": 2,
+    "source_question_id": 262,
+    "front": "What should be considered when a small cutaneous squamous cell carcinoma has deep invasion in an immunosuppressed patient?",
+    "back": "Assess both tumor features and patient risk. A small visible diameter does not rule out higher risk when deep invasion and immunosuppression are present.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 59,
+    "chapter": 2,
+    "source_question_id": 308,
+    "front": "How do deep invasion and poor differentiation affect cutaneous squamous cell carcinoma risk?",
+    "back": "Both can indicate more concerning tumor behavior and should inform risk assessment and management under current guidance.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 60,
+    "chapter": 2,
+    "source_question_id": 322,
+    "front": "What features make a recurrent facial basal cell carcinoma more challenging to treat?",
+    "back": "Recurrence, poorly defined borders, an infiltrative pattern, and a central facial site increase concern and can favor complete margin assessment while preserving tissue.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 61,
+    "chapter": 2,
+    "source_question_id": 328,
+    "front": "What should guide follow-up for high-risk cutaneous squamous cell carcinoma after the wound heals?",
+    "back": "Follow-up should reflect tumor risk, patient factors, and current recommendations. Wound healing alone does not determine surveillance needs.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 62,
+    "chapter": 2,
+    "source_question_id": 353,
+    "front": "Can basal cell carcinoma be locally destructive even though metastasis is uncommon?",
+    "back": "Yes. Basal cell carcinoma rarely spreads to distant sites, but it can invade and damage nearby tissue if not adequately treated.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 63,
+    "chapter": 2,
+    "source_question_id": 384,
+    "front": "What factors should guide treatment planning for cutaneous squamous cell carcinoma on the ear?",
+    "back": "Consider tumor risk features, the ear’s anatomy and function, patient health, and treatment goals. Use current guidance to select care.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 64,
+    "chapter": 2,
+    "source_question_id": 461,
+    "front": "How does the metastatic potential of cutaneous squamous cell carcinoma generally compare with basal cell carcinoma?",
+    "back": "Cutaneous squamous cell carcinoma has greater metastatic potential, especially when high-risk features are present. Basal cell carcinoma is usually locally destructive and rarely metastasizes.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 65,
+    "chapter": 2,
+    "source_question_id": 592,
+    "front": "Why should a patient continue sun protection after a basal cell carcinoma has healed?",
+    "back": "Sun protection reduces ultraviolet exposure and helps lower future skin cancer risk, though it cannot prevent every skin cancer.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 66,
+    "chapter": 2,
+    "source_question_id": 656,
+    "front": "What should determine the extent of margin assessment for a high-risk cutaneous squamous cell carcinoma?",
+    "back": "Use the tumor’s risk features and site, together with patient factors and current guidance, to choose an appropriate method of margin assessment.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 67,
+    "chapter": 2,
+    "source_question_id": 682,
+    "front": "Why can’t one treatment plan be used for every cutaneous squamous cell carcinoma?",
+    "back": "Tumors differ in size, site, depth, histology, recurrence, and patient context. Treatment should be selected for the individual case using current recommendations.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 68,
+    "chapter": 2,
+    "source_question_id": 22,
+    "front": "Why might margin-controlled surgery be considered for a small infiltrative basal cell carcinoma near the eyelid?",
+    "back": "The central facial site, poorly defined border, and infiltrative pattern raise concern. Margin-controlled surgery can assess margins while helping preserve uninvolved tissue near the eyelid.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 69,
+    "chapter": 2,
+    "source_question_id": 42,
+    "front": "Why do melanoma thickness and ulceration matter after biopsy?",
+    "back": "They are important pathology features used in staging and can inform discussions about further management and follow-up.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 70,
+    "chapter": 2,
+    "source_question_id": 51,
+    "front": "How does a diagnostic biopsy differ from definitive melanoma treatment?",
+    "back": "The diagnostic biopsy establishes the diagnosis and provides pathology details such as tumor depth. Those findings guide planning for definitive treatment under current guidance.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 71,
+    "chapter": 2,
+    "source_question_id": 82,
+    "front": "What should guide treatment choice for nodular basal cell carcinoma with a poorly defined border on the central face?",
+    "back": "Consider the clinical and pathology findings, site, border definition, recurrence history, and patient factors. A nodular subtype alone does not settle the treatment choice.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 72,
+    "chapter": 2,
+    "source_question_id": 92,
+    "front": "What pathology information helps determine whether sentinel lymph node biopsy should be discussed for melanoma?",
+    "back": "The decision depends on melanoma pathology and the patient’s full case, not visible diameter alone. Apply current staging guidance and discuss the options with the patient.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 73,
+    "chapter": 2,
+    "source_question_id": 142,
+    "front": "How should a skin cancer pathology result be interpreted?",
+    "back": "Interpret it alongside the lesion’s clinical appearance, location, size, borders, recurrence history, and patient factors. Reconcile the findings if the pathology and clinical picture do not match.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 74,
+    "chapter": 2,
+    "source_question_id": 169,
+    "front": "Why does perineural invasion matter in cutaneous squamous cell carcinoma?",
+    "back": "Perineural invasion is a risk feature that may affect further assessment and management, even when the visible lesion has been removed. Consider it with the rest of the tumor and patient findings.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 75,
+    "chapter": 2,
+    "source_question_id": 182,
+    "front": "Can a small skin cancer still be high risk?",
+    "back": "Yes. Aggressive histology, a high-risk site, poorly defined borders, recurrence, depth, and patient factors can matter as much as or more than visible size.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 76,
+    "chapter": 2,
+    "source_question_id": 210,
+    "front": "Does a clear examined margin guarantee that a skin cancer will never recur?",
+    "back": "No. A clear margin is reassuring for the excised tumor, but recurrence risk is not zero. Follow-up also depends on tumor type and patient risk.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 77,
+    "chapter": 2,
+    "source_question_id": 223,
+    "front": "Why might a small basal cell carcinoma on the nose need detailed margin assessment?",
+    "back": "The nasal site, poorly defined border, and aggressive growth pattern can increase risk and make tissue preservation important. These features may support margin-controlled surgery.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 78,
+    "chapter": 2,
+    "source_question_id": 229,
+    "front": "How should treatment planning account for immunosuppression and a skin cancer on a functional facial site?",
+    "back": "Consider pathology, location, immune status, and other patient factors together. Use the full risk picture and current guidance rather than tumor size alone.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 79,
+    "chapter": 2,
+    "source_question_id": 282,
+    "front": "How can melanoma thickness and ulceration affect care after the lesion is removed?",
+    "back": "These pathology features can inform staging and discussions about additional management. Interpret them with the rest of the patient’s findings.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 80,
+    "chapter": 2,
+    "source_question_id": 288,
+    "front": "Why should reconstruction planning be coordinated with tumor clearance planning?",
+    "back": "The repair must account for whether the tumor is fully cleared while preserving nearby function. Timing and method depend on how margins are assessed and the defect’s needs.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 81,
+    "chapter": 2,
+    "source_question_id": 292,
+    "front": "Does a clear margin mean a patient with prior skin cancers can stop follow-up?",
+    "back": "No. A clear margin addresses the excised tumor; it does not prevent a new skin cancer. Ongoing surveillance should reflect the patient’s history and risk factors.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 82,
+    "chapter": 2,
+    "source_question_id": 312,
+    "front": "How do deep invasion and immunosuppression affect a small cutaneous squamous cell carcinoma?",
+    "back": "They can increase concern and affect risk assessment and management. Visible size alone does not capture the tumor’s behavior or the patient’s risk.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 83,
+    "chapter": 2,
+    "source_question_id": 319,
+    "front": "What should guide follow-up for recurrent high-risk cutaneous squamous cell carcinoma in an immunosuppressed patient?",
+    "back": "Tailor surveillance to tumor features, immune status, recurrence history, current findings, and current guidance.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 84,
+    "chapter": 2,
+    "source_question_id": 339,
+    "front": "What features should guide treatment discussion for an infiltrative basal cell carcinoma on the central face?",
+    "back": "Consider the central facial site, poorly defined borders, infiltrative histology, and patient circumstances. Treatment should follow current guidance and account for tissue preservation.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 85,
+    "chapter": 2,
+    "source_question_id": 359,
+    "front": "Can a limited biopsy alone determine definitive treatment for a skin cancer on a high-risk facial site?",
+    "back": "Usually not. Interpret the biopsy with the full clinical assessment, including tumor site and extent, pathology, and patient factors.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 86,
+    "chapter": 2,
+    "source_question_id": 442,
+    "front": "What factors besides visible size can determine whether margin-controlled surgery is appropriate?",
+    "back": "Site, histology, border definition, recurrence, and patient factors can all affect treatment choice. Apply current guidance to the individual tumor.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 87,
+    "chapter": 2,
+    "source_question_id": 464,
+    "front": "What is the clinical importance of perineural involvement in a skin cancer specimen?",
+    "back": "It can be an important risk feature. Interpret it with tumor type, extent, site, symptoms, and patient factors to decide whether further assessment or planning is needed.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 88,
+    "chapter": 2,
+    "source_question_id": 502,
+    "front": "How should a skin cancer biopsy result be used when planning treatment?",
+    "back": "Review the pathology with the biopsy site and clinical examination. The combined findings guide appropriate next steps.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 89,
+    "chapter": 2,
+    "source_question_id": 526,
+    "front": "What should guide treatment choice for a skin cancer on a high-risk site?",
+    "back": "Consider tumor risk, location, pathology, patient circumstances, and functional needs. Do not choose an option from the site or wound status alone.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 90,
+    "chapter": 2,
+    "source_question_id": 776,
+    "front": "How should follow-up differ for high-risk and low-risk skin cancers?",
+    "back": "Tailor follow-up to the tumor’s pathology, site, prior treatment, recurrence, patient history, and current guidance. One schedule does not fit every patient.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 91,
+    "chapter": 2,
+    "source_question_id": 2,
+    "front": "When feasible, what biopsy best measures Breslow thickness in a suspicious melanoma?",
+    "back": "A narrow-margin excisional biopsy that includes the full lesion depth is generally preferred. It best supports measurement of Breslow thickness when it can be performed without major functional harm.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 92,
+    "chapter": 2,
+    "source_question_id": 3,
+    "front": "Which signaling pathway is commonly altered in basal cell carcinoma?",
+    "back": "The Hedgehog pathway. PTCH1 normally restrains this pathway, while SMO transmits its signals; disrupted control can promote abnormal growth.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 93,
+    "chapter": 2,
+    "source_question_id": 5,
+    "front": "What normal structure can mimic basal cell carcinoma in a Mohs frozen section?",
+    "back": "A hair follicle can contain basaloid cells that resemble tumor in a single view. Review the structure’s full architecture before marking residual carcinoma.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 94,
+    "chapter": 2,
+    "source_question_id": 58,
+    "front": "Why may a recurrent facial basal cell carcinoma with indistinct borders need margin-controlled surgery?",
+    "back": "Recurrence, poorly defined borders, and a functional facial site can support detailed margin assessment and tissue preservation.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 95,
+    "chapter": 2,
+    "source_question_id": 78,
+    "front": "How should skin cancer surveillance be planned for a patient with multiple prior tumors and immunosuppression?",
+    "back": "Individualize surveillance using prior tumors, immune status, other risk factors, and current guidance. Avoid assuming one fixed interval fits everyone.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 96,
+    "chapter": 2,
+    "source_question_id": 108,
+    "front": "What should guide the timing of reconstruction for a high-risk facial skin cancer?",
+    "back": "Coordinate reconstruction with the margin assessment method and the certainty of tumor clearance, while considering tissue preservation and function.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 97,
+    "chapter": 2,
+    "source_question_id": 119,
+    "front": "When should a recurrent skin cancer near an airway structure prompt specialist consultation?",
+    "back": "Consider coordinated specialist care when the site, recurrence, or uncertain margin and repair plan could affect breathing or other important function.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 98,
+    "chapter": 2,
+    "source_question_id": 128,
+    "front": "What should treatment planning consider for a skin cancer on the ear?",
+    "back": "Balance tumor clearance with the ear’s anatomy, shape, and function. Consider tumor risk and the patient’s needs when planning treatment and repair.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 99,
+    "chapter": 2,
+    "source_question_id": 132,
+    "front": "What should guide surgical margins for melanoma?",
+    "back": "Use the biopsy pathology, including tumor depth, and current melanoma recommendations. Visible diameter alone does not determine the margin.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 100,
+    "chapter": 2,
+    "source_question_id": 138,
+    "front": "Why may a complex facial skin cancer require coordinated input from several specialists?",
+    "back": "A tumor near a functional structure may need coordinated planning for clearance, pathology review, and reconstruction to protect function.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 101,
+    "chapter": 3,
+    "source_question_id": 105,
+    "front": "How can skin laxity guide the direction of an elliptical excision?",
+    "back": "When the required margins and anatomy allow, align the ellipse with a direction that permits lower-tension closure. Skin laxity and nearby landmarks also affect the plan.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 102,
+    "chapter": 3,
+    "source_question_id": 135,
+    "front": "What should guide the choice of a hemostasis method for a bleeding vessel?",
+    "back": "Match the method to the vessel’s size and location, the nearby structures, and the procedure. Pressure, ligation, or electrosurgery may be appropriate in different situations.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 103,
+    "chapter": 3,
+    "source_question_id": 155,
+    "front": "What should be checked in the recipient bed before placing a skin graft?",
+    "back": "Check that the bed is suitable and has enough blood supply to support graft healing. A poorly vascularized bed can make graft take less reliable.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 104,
+    "chapter": 3,
+    "source_question_id": 969,
+    "front": "What should happen when a patient develops new one-sided facial weakness after a procedure near a nerve branch?",
+    "back": "Arrange prompt, focused clinical assessment. A new motor deficit near a nerve’s course needs evaluation of its extent and possible cause.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 105,
+    "chapter": 3,
+    "source_question_id": 20,
+    "front": "Which suture pattern can help evert wound edges that tend to roll inward?",
+    "back": "A vertical mattress pattern can encourage edge eversion and provide support. Use controlled tension because an overly tight stitch can impair circulation or leave track marks.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 106,
+    "chapter": 3,
+    "source_question_id": 23,
+    "front": "Why should a pathology requisition include the lesion’s exact site, size, appearance, and relevant history?",
+    "back": "These details help the pathologist interpret the tissue in clinical context and recognize relevant risk features. Include the suspected diagnosis and prior treatment when known.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 107,
+    "chapter": 3,
+    "source_question_id": 40,
+    "front": "How does a rotation flap move tissue into a defect?",
+    "back": "It pivots nearby attached tissue through a curved arc into the defect, while retaining its connection and blood supply.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 108,
+    "chapter": 3,
+    "source_question_id": 123,
+    "front": "Why must a local flap retain a suitable attachment to nearby tissue?",
+    "back": "The attachment helps maintain the flap’s blood supply as it is moved. Flap design must also account for tissue movement, tension, and nearby anatomy.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 109,
+    "chapter": 3,
+    "source_question_id": 134,
+    "front": "How does orienting an excision specimen help when tumor is found at a margin?",
+    "back": "A suture, notch, dye, or diagram can map the involved edge back to the patient. That information helps the team plan where additional tissue may be needed.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 110,
+    "chapter": 3,
+    "source_question_id": 143,
+    "front": "What should guide flap design near the eyebrow?",
+    "back": "Plan tissue movement and closure tension to protect eyebrow position and function. Consider nearby anatomy and the direction of pull before choosing the flap design.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 111,
+    "chapter": 3,
+    "source_question_id": 146,
+    "front": "How can a surgeon address a small length mismatch between the sides of a linear wound?",
+    "back": "Careful bite spacing and tissue advancement can redistribute excess length and help align the edges. The adjustment should avoid excessive tension or unnecessary tissue removal.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 112,
+    "chapter": 3,
+    "source_question_id": 179,
+    "front": "Why may a wound be closed in layers?",
+    "back": "A deeper layer can reduce dead space, support the tissue, and shift tension away from the skin edges. A superficial layer then aligns the epidermis.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 113,
+    "chapter": 3,
+    "source_question_id": 186,
+    "front": "What recipient-bed feature is important for a skin graft to heal?",
+    "back": "The bed needs suitable tissue and blood supply to support graft healing. A detached graft depends on the recipient bed for nutrients and new circulation.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 114,
+    "chapter": 3,
+    "source_question_id": 195,
+    "front": "What should be weighed before undermining tissue around a cheek defect?",
+    "back": "Balance the mobility needed for closure against the risks to perfusion, nearby anatomy, and wound tension. Undermine only as much as the repair requires.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 115,
+    "chapter": 3,
+    "source_question_id": 200,
+    "front": "What does wound-edge eversion mean during closure?",
+    "back": "The wound edges are gently turned upward at the skin surface while still being brought together. They are approximated, not pulled apart.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 116,
+    "chapter": 3,
+    "source_question_id": 214,
+    "front": "What factors should guide incision direction on the cheek?",
+    "back": "Consider skin-tension direction, nearby anatomy, the required treatment margin, and the planned closure. Tumor clearance and function take priority over cosmetic alignment.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 117,
+    "chapter": 3,
+    "source_question_id": 225,
+    "front": "Why can a high-tension closure near the eyelid be a problem?",
+    "back": "Pull on the eyelid can change its position and interfere with function. Consider another repair if direct closure would create harmful distortion.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 118,
+    "chapter": 3,
+    "source_question_id": 236,
+    "front": "What should a clinician consider when planning local anesthesia for an office procedure?",
+    "back": "Consider the patient’s history, the procedure, the target area, the chosen agent and dose, and appropriate safety monitoring. The plan should fit the individual situation.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 119,
+    "chapter": 3,
+    "source_question_id": 316,
+    "front": "How should tissue laxity and closure tension affect an elliptical excision’s orientation?",
+    "back": "When the margins and anatomy permit, choose an orientation that allows the wound to close with less tension. Consider nearby landmarks and how the skin moves.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 120,
+    "chapter": 3,
+    "source_question_id": 336,
+    "front": "What should guide reconstruction near the eyebrow when direct closure could pull it downward?",
+    "back": "Choose a repair that protects brow position and function while managing closure tension. The direction of tissue movement and nearby anatomy matter.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 121,
+    "chapter": 3,
+    "source_question_id": 361,
+    "front": "Why may a bolster dressing be used after a skin graft is placed?",
+    "back": "It helps keep the graft in even contact with the recipient bed and limits movement. This can reduce shear and fluid collection during early healing.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 122,
+    "chapter": 3,
+    "source_question_id": 393,
+    "front": "What is the key difference between a skin flap and a skin graft?",
+    "back": "A flap is moved while retaining an attached blood supply. A graft is detached and must receive support from the recipient bed as it heals.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 123,
+    "chapter": 3,
+    "source_question_id": 434,
+    "front": "Why consider relaxed skin-tension directions when planning a closure?",
+    "back": "They can influence closure forces and scar appearance. The planned margin, function, and anatomy still take priority.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 124,
+    "chapter": 3,
+    "source_question_id": 444,
+    "front": "Why might absorbable buried sutures be used in a deep closure?",
+    "back": "They can support deeper tissue during early healing and help shift tension away from the skin surface. They are designed to break down over time.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 125,
+    "chapter": 3,
+    "source_question_id": 624,
+    "front": "When might a surgeon consider a local flap for a nasal defect?",
+    "back": "A flap may bring nearby tissue with an attached blood supply and a useful match in color or thickness. The defect, available tissue, anatomy, and patient’s needs guide the choice.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 126,
+    "chapter": 3,
+    "source_question_id": 684,
+    "front": "What should guide incision direction on the cheek?",
+    "back": "Consider skin-tension direction, local anatomy, and closure needs. Do not compromise the required margin or function to improve scar alignment.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 127,
+    "chapter": 3,
+    "source_question_id": 734,
+    "front": "What should guide the direction of a flap’s movement?",
+    "back": "Consider the defect’s shape, available tissue, nearby structures, and the direction of tension. The planned movement should avoid distorting important landmarks.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 128,
+    "chapter": 3,
+    "source_question_id": 794,
+    "front": "What factors help determine whether a defect is repaired with a graft or a flap?",
+    "back": "Consider the defect, the recipient bed’s blood supply, available nearby tissue, location, function, and the patient’s needs. A graft and a flap heal in different ways.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 129,
+    "chapter": 6,
+    "source_question_id": 849,
+    "front": "What should a patient do if a surgical dressing remains saturated with blood despite firm pressure?",
+    "back": "Seek prompt clinical assessment and follow the clinician’s bleeding instructions. Persistent bleeding despite pressure needs timely evaluation.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 130,
+    "chapter": 6,
+    "source_question_id": 899,
+    "front": "What should a patient do after sudden vision loss following a facial procedure?",
+    "back": "Seek emergency evaluation immediately. Sudden vision loss after a facial procedure may signal a sight-threatening complication.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 131,
+    "chapter": 6,
+    "source_question_id": 909,
+    "front": "Why is rapidly worsening neck swelling with difficulty swallowing after a procedure an emergency?",
+    "back": "The swelling may threaten the airway. Arrange emergency evaluation immediately.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 132,
+    "chapter": 6,
+    "source_question_id": 929,
+    "front": "What does rapidly growing, tense swelling with severe pain at an operative site require?",
+    "back": "Urgent in-person assessment for a possible bleeding complication, such as a hematoma.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 133,
+    "chapter": 6,
+    "source_question_id": 949,
+    "front": "How should new severe headache and confusion after a procedure be handled?",
+    "back": "Arrange emergency assessment. These can be warning signs of an acute neurologic problem.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 134,
+    "chapter": 6,
+    "source_question_id": 989,
+    "front": "What should be done when a patient has growing painful swelling, ongoing bleeding, and dizziness after a procedure?",
+    "back": "Arrange emergency assessment because the combination may indicate significant blood loss or another serious complication.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 135,
+    "chapter": 6,
+    "source_question_id": 998,
+    "front": "What is the urgent response to fainting with persistent bleeding after a procedure?",
+    "back": "Call emergency services or arrange immediate emergency evaluation. Fainting with ongoing bleeding needs urgent assessment.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 136,
+    "chapter": 3,
+    "source_question_id": 9,
+    "front": "Why might a local flap be considered when a defect has a poorly vascularized wound bed?",
+    "back": "A local flap remains attached to nearby tissue and retains its blood supply as it moves. The surgeon must still assess available tissue, defect shape, and nearby anatomy.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 137,
+    "chapter": 3,
+    "source_question_id": 12,
+    "front": "How do buried dermal sutures help in a moderate-tension facial closure?",
+    "back": "They bring deeper tissue together, reduce dead space, and shift some tension away from the skin edges. The superficial stitches can then align the epidermis.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 138,
+    "chapter": 3,
+    "source_question_id": 13,
+    "front": "What conditions help a detached skin graft heal on a recipient bed?",
+    "back": "The graft needs stable, close contact with a suitable vascular bed. Early nutrient diffusion and later vascular connections support healing.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 139,
+    "chapter": 3,
+    "source_question_id": 25,
+    "front": "How can a bolster dressing support early healing of a full-thickness skin graft?",
+    "back": "It stabilizes graft-to-bed contact and helps limit shear and fluid collection. The dressing should support the graft without creating harmful pressure.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 140,
+    "chapter": 3,
+    "source_question_id": 28,
+    "front": "How should a changing scar several weeks after surgery be discussed when the concern is appearance alone?",
+    "back": "Explain that scars can continue to remodel for months and may change over time. Consider function, symptoms, and the stage of healing before discussing elective revision; functional problems need earlier assessment.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 141,
+    "chapter": 3,
+    "source_question_id": 33,
+    "front": "How is a vertical mattress suture placed, and what does it help achieve?",
+    "back": "It uses a deeper, wider bite followed by a more superficial bite near the wound edge. This can provide support and encourage eversion when tension is controlled.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 142,
+    "chapter": 3,
+    "source_question_id": 35,
+    "front": "How can a surgeon close a thin triangular wound tip while protecting its blood supply?",
+    "back": "Use a corner-sparing technique that supports the tip without tightly compressing it. Excessive tension can threaten perfusion.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 143,
+    "chapter": 3,
+    "source_question_id": 43,
+    "front": "How does an advancement flap move tissue into a defect?",
+    "back": "It slides adjacent attached tissue forward in a relatively straight direction. Unlike a rotation flap, it does not primarily pivot through a curved arc.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 144,
+    "chapter": 3,
+    "source_question_id": 50,
+    "front": "How does a newly placed skin graft receive early nutritional support?",
+    "back": "Nutrients initially diffuse from the recipient bed into the graft. Later, vascular connections develop to support the graft.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 145,
+    "chapter": 3,
+    "source_question_id": 53,
+    "front": "What should be assessed before reconstructing a defect near the nasal ala?",
+    "back": "Assess tissue laxity, the direction of closure pull, nostril function, and the available repair options. The plan should protect the nasal margin and preserve function.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 146,
+    "chapter": 3,
+    "source_question_id": 56,
+    "front": "How does a local flap retain blood supply while it is transferred?",
+    "back": "It stays connected to adjacent tissue during movement, preserving an attached blood supply. A graft is detached and depends on the recipient bed.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 147,
+    "chapter": 3,
+    "source_question_id": 63,
+    "front": "Why should a wound with a small surface opening be checked for a deeper cavity?",
+    "back": "A narrow opening can hide a larger pocket or undermined area. Assess the wound’s full depth and extent before deciding how to close or repair it.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 148,
+    "chapter": 3,
+    "source_question_id": 69,
+    "front": "When might careful adjustment of uneven wound edges improve closure alignment?",
+    "back": "It may help when the edges are healthy and there is no concern about residual tumor at the margins. Preserve tissue and avoid unnecessary distortion.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 149,
+    "chapter": 3,
+    "source_question_id": 73,
+    "front": "How do buried dermal sutures reduce tension during cheek-wound closure?",
+    "back": "They bring deeper tissue together and transfer some pulling force away from the epidermis. This can help the skin edges meet with less surface tension.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 150,
+    "chapter": 3,
+    "source_question_id": 79,
+    "front": "What should be considered if direct closure would place excessive tension on a defect?",
+    "back": "Assess possible distortion of nearby landmarks and effects on function or healing. Consider an alternative repair rather than forcing the edges together.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 151,
+    "chapter": 4,
+    "source_question_id": 313,
+    "front": "What two flap movements can move nearby tissue straight forward or along a curved arc?",
+    "back": "Advancement moves tissue forward in a straight line; rotation pivots tissue through an arc. Both are local flap movements that keep an attached blood supply.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 152,
+    "chapter": 4,
+    "source_question_id": 83,
+    "front": "What type of flap pivots through a curved arc to fill a nearby defect?",
+    "back": "A rotation flap moves attached nearby tissue through an arc around a pivot point. Its design must preserve blood flow and account for how the donor area will close.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 153,
+    "chapter": 4,
+    "source_question_id": 226,
+    "front": "How does a rotation flap move tissue into a nearby defect?",
+    "back": "It pivots around a point and moves through a curved arc while remaining attached to its blood supply.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 154,
+    "chapter": 4,
+    "source_question_id": 296,
+    "front": "What movement defines a rotation flap?",
+    "back": "A rotation flap pivots around a point and moves adjacent attached tissue through a curved arc. The surgeon plans for tissue laxity and donor-site closure.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 155,
+    "chapter": 4,
+    "source_question_id": 838,
+    "front": "When is direct closure a reasonable way to close a defect?",
+    "back": "When the wound edges can meet without excessive tension or distortion. The surgeon also considers nearby functional structures.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 156,
+    "chapter": 4,
+    "source_question_id": 848,
+    "front": "What should guide closure when pulling the wound edges could distort a nearby free margin?",
+    "back": "Assess the direction and amount of tension and protect the nearby structure’s position and function. Choose another repair if direct closure would cause distortion.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 157,
+    "chapter": 4,
+    "source_question_id": 109,
+    "front": "How does a transposition flap move tissue into a nearby defect?",
+    "back": "It moves attached tissue over intervening intact skin into the defect. The flap retains a blood supply through its base.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 158,
+    "chapter": 4,
+    "source_question_id": 113,
+    "front": "What can a surgeon do if an advancement flap leaves a standing cone at one end?",
+    "back": "Reassess the flap design and, when appropriate, make a limited adjustment to the excess tissue. The correction should avoid unnecessarily enlarging the defect or distorting nearby landmarks.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 159,
+    "chapter": 4,
+    "source_question_id": 156,
+    "front": "What should guide reconstruction of a nasal-tip defect when nearby cheek skin is available?",
+    "back": "Choose a repair that provides suitable tissue match while preserving nasal contour and function. Consider the defect and the direction of tension before selecting a flap or other method.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 160,
+    "chapter": 4,
+    "source_question_id": 173,
+    "front": "What is the defining movement of a transposition flap?",
+    "back": "The flap moves attached tissue across intervening intact skin into the defect. The surgeon plans the movement arc and donor-site closure.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 161,
+    "chapter": 4,
+    "source_question_id": 183,
+    "front": "Which local flap moves adjacent tissue forward in a straight line?",
+    "back": "An advancement flap moves adjacent attached tissue forward into the defect. It does not pivot through an arc or cross intervening skin.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 162,
+    "chapter": 4,
+    "source_question_id": 273,
+    "front": "What distinguishes a transposition flap from an advancement flap?",
+    "back": "A transposition flap moves attached tissue across intervening intact skin. An advancement flap moves tissue forward in a straight line.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 163,
+    "chapter": 4,
+    "source_question_id": 325,
+    "front": "What factors should guide the choice between direct closure and a graft?",
+    "back": "Consider the defect, available tissue, tension, color match, function, and the patient’s needs. Choose the method that closes the wound without avoidable distortion or harm.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 164,
+    "chapter": 4,
+    "source_question_id": 333,
+    "front": "What is the key blood-supply difference between a local flap and a skin graft?",
+    "back": "A local flap remains attached to its blood supply as it moves. A graft is detached and depends on a suitable vascular recipient bed to heal.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 165,
+    "chapter": 4,
+    "source_question_id": 483,
+    "front": "What problem can a Burow triangle help address in an advancement flap?",
+    "back": "Removing a Burow triangle can reduce excess tissue that forms a standing cone. The surgeon should remove only what is needed to improve contour.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 166,
+    "chapter": 4,
+    "source_question_id": 544,
+    "front": "Why does a surgeon consider skin-tension lines when designing a flap?",
+    "back": "Tension direction and flap movement can affect closure, scar orientation, and nearby function. Skin-tension lines help with planning but do not override functional anatomy.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 167,
+    "chapter": 4,
+    "source_question_id": 614,
+    "front": "What should be assessed before choosing reconstruction for a forehead defect near the brow?",
+    "back": "Assess tissue mobility, tension direction, brow position, and nearby function. The chosen repair should close the defect without pulling the brow out of position.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 168,
+    "chapter": 4,
+    "source_question_id": 644,
+    "front": "How does a bilobed flap help reconstruct a selected nasal defect?",
+    "back": "It transfers adjacent tissue through two connected lobes, redistributing movement and tension. The design must still protect nasal contour and nearby function.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 169,
+    "chapter": 4,
+    "source_question_id": 804,
+    "front": "Why may a surgeon undermine tissue before closing a wound in a tight area?",
+    "back": "Undermining can increase tissue mobility and help the edges meet with less tension. It must be performed in an appropriate plane while protecting important structures and blood supply.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 170,
+    "chapter": 4,
+    "source_question_id": 858,
+    "front": "What should reconstruction protect when a defect lies over a joint?",
+    "back": "Preserve movement and function while closing the wound with acceptable tension. A closure that restricts the joint is not an adequate repair.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 171,
+    "chapter": 4,
+    "source_question_id": 928,
+    "front": "What should a surgeon consider when direct closure on a tight scalp would create excessive tension?",
+    "back": "Assess tissue mobility and compare suitable alternatives, such as a flap, graft, or healing by secondary intention. The choice depends on the defect, surrounding tissue, and patient factors.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 172,
+    "chapter": 4,
+    "source_question_id": 95,
+    "front": "How can buried sutures help close a wound that is likely to move?",
+    "back": "Buried sutures support deeper tissue and can shift tension away from the skin surface. They may help keep the wound edges aligned during healing.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 173,
+    "chapter": 4,
+    "source_question_id": 126,
+    "front": "Why must a surgeon use care when undermining tissue?",
+    "back": "Undermining increases tissue mobility but changes tissue planes and can affect blood supply or nearby structures. Its extent should match the repair and the anatomy.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 174,
+    "chapter": 4,
+    "source_question_id": 159,
+    "front": "How are simple interrupted sutures tied?",
+    "back": "Each stitch is tied separately, so individual stitches can be adjusted or removed without undoing the entire line.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 175,
+    "chapter": 4,
+    "source_question_id": 163,
+    "front": "What should guide reconstruction when a cheek defect is close to the lower eyelid?",
+    "back": "Assess the direction of closure tension and protect eyelid position and function. Avoid a repair that pulls the lower lid downward.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 176,
+    "chapter": 4,
+    "source_question_id": 244,
+    "front": "What should guide repair of a forehead defect when direct closure might distort nearby anatomy?",
+    "back": "Assess tissue laxity, tension, and nearby structures before choosing among closure options. The repair should preserve function and avoid distortion.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 177,
+    "chapter": 4,
+    "source_question_id": 285,
+    "front": "Why may buried sutures be used before closing the skin surface?",
+    "back": "They can support deeper tissue, reduce dead space, and move some tension away from the epidermis. The exact role depends on the wound and closure plan.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 178,
+    "chapter": 4,
+    "source_question_id": 293,
+    "front": "How do buried sutures help with a wound under moderate tension?",
+    "back": "They approximate deeper tissue and can reduce tension on the skin surface. Surface sutures then align the wound edges.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 179,
+    "chapter": 4,
+    "source_question_id": 354,
+    "front": "What should guide flap direction when a cheek defect is near the lower eyelid?",
+    "back": "Plan the direction of tissue movement to protect eyelid position and function. Consider nearby structures and tension before choosing the flap.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 180,
+    "chapter": 4,
+    "source_question_id": 381,
+    "front": "What can a Z-plasty change in a scar or contracted area?",
+    "back": "It rearranges triangular flaps to redirect a scar and change local tissue length along an axis. The effect depends on the design and tissue available.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 181,
+    "chapter": 4,
+    "source_question_id": 404,
+    "front": "Why are deep sutures placed before superficial sutures in a layered closure?",
+    "back": "Deep sutures bring deeper tissue together and can reduce tension on the skin surface. Superficial sutures then align the epidermal edges.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 182,
+    "chapter": 4,
+    "source_question_id": 411,
+    "front": "How can undermining help a linear wound close?",
+    "back": "It releases some tissue attachments beside the wound, increasing mobility so the edges may meet with less tension. The surgeon must respect the proper tissue plane and nearby anatomy.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 183,
+    "chapter": 4,
+    "source_question_id": 465,
+    "front": "What should guide repair of a scalp defect when nearby tissue has limited mobility?",
+    "back": "Consider the defect, scalp mobility, wound-bed support, hair-bearing skin, function, and patient needs. Compare appropriate options rather than assuming one method is best for every scalp wound.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 184,
+    "chapter": 4,
+    "source_question_id": 471,
+    "front": "Why may a deeper wound need a layered closure instead of surface sutures alone?",
+    "back": "Approximating deeper tissue can distribute tension and support the repair. Surface sutures align the skin edges.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 185,
+    "chapter": 4,
+    "source_question_id": 524,
+    "front": "How does a rotation flap move tissue near a curved anatomic boundary?",
+    "back": "It moves adjacent attached tissue through an arc around a pivot. The design should preserve blood flow and avoid distorting nearby structures.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 186,
+    "chapter": 4,
+    "source_question_id": 574,
+    "front": "What is one practical advantage of interrupted sutures?",
+    "back": "Each stitch can be adjusted or removed separately, which allows the surgeon to manage different parts of the wound independently.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 187,
+    "chapter": 4,
+    "source_question_id": 724,
+    "front": "Why should hair direction and brow symmetry be considered when repairing a defect near the eyebrow?",
+    "back": "Tissue movement can shift hair-bearing skin or alter brow position. Planning should protect these landmarks and preserve function.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 188,
+    "chapter": 4,
+    "source_question_id": 764,
+    "front": "How can buried sutures support a deeper wound closure?",
+    "back": "They approximate deeper tissue and can reduce tension on the superficial closure. Their placement should avoid excessive dead space or a palpable knot.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 189,
+    "chapter": 4,
+    "source_question_id": 824,
+    "front": "Why should local skin laxity be checked before planning direct advancement?",
+    "back": "Limited mobility can make advancement closure too tight or distort nearby structures. If tension would be excessive, consider another repair option.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 190,
+    "chapter": 4,
+    "source_question_id": 878,
+    "front": "What should guide closure near the lower eyelid?",
+    "back": "Plan the tension direction and tissue movement to preserve eyelid position and function. Avoid downward pull on the lid margin.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 191,
+    "chapter": 4,
+    "source_question_id": 888,
+    "front": "What should reconstruction preserve when a defect lies on a convex surface?",
+    "back": "Consider the surface contour and tissue tension so healing does not flatten or distort the area. The repair should also fit the defect and preserve function.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 192,
+    "chapter": 4,
+    "source_question_id": 898,
+    "front": "What should be assessed before repairing a defect near the nose?",
+    "back": "Assess available tissue, mobility, nearby landmarks, and the direction of tension. Plan the repair to avoid shifting or distorting nasal structures.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 193,
+    "chapter": 4,
+    "source_question_id": 908,
+    "front": "What should reconstruction protect when a defect is close to the ear canal or another ear opening?",
+    "back": "Protect the opening, nearby landmarks, and function while selecting a repair that fits the defect and available tissue.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 194,
+    "chapter": 4,
+    "source_question_id": 948,
+    "front": "Why should tissue movement and tension direction be considered during reconstruction?",
+    "back": "They can shift nearby landmarks or distort a functional border. Plan the repair to preserve position and function.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 195,
+    "chapter": 4,
+    "source_question_id": 978,
+    "front": "What should guide repair of a defect in thin skin with little laxity?",
+    "back": "Assess tissue availability, mobility, nearby structures, and the tension each option would create. Choose a repair that can close the defect without avoidable distortion.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 196,
+    "chapter": 4,
+    "source_question_id": 91,
+    "front": "Why does the direction of closure tension matter near the lower eyelid?",
+    "back": "Excessive or poorly directed tension can pull on the eyelid margin and alter its position or function. The repair should minimize that risk.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 197,
+    "chapter": 4,
+    "source_question_id": 184,
+    "front": "Why is the knot of a buried dermal suture placed below the skin surface?",
+    "back": "Keeping the knot buried supports deeper closure while reducing exposed suture material at the surface. Placement should avoid a prominent or palpable knot.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 198,
+    "chapter": 4,
+    "source_question_id": 205,
+    "front": "What should guide flap direction when a facial defect is close to a free margin?",
+    "back": "Plan tissue movement to limit tension and protect the nearby functional border. A technically possible flap may be unsuitable if it distorts that margin.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 199,
+    "chapter": 4,
+    "source_question_id": 219,
+    "front": "How does a local flap differ from a skin graft?",
+    "back": "A local flap remains attached to adjacent tissue and keeps an attached blood supply as it moves. A graft is detached and depends on the recipient bed to establish circulation.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 200,
+    "chapter": 4,
+    "source_question_id": 231,
+    "front": "What is the purpose of a buried dermal stitch in a layered closure?",
+    "back": "It supports deeper tissue and can shift tension away from the skin surface. Superficial sutures align the epidermal edges.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 201,
+    "chapter": 5,
+    "source_question_id": 90,
+    "front": "What changes in a scar during remodeling after the skin closes?",
+    "back": "Collagen fibers reorganize and some small blood vessels regress. The scar often becomes flatter and paler, though it may remain weaker than uninjured skin.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 202,
+    "chapter": 5,
+    "source_question_id": 247,
+    "front": "What should a patient do if a surgical wound develops worsening warmth, tenderness, spreading redness, and cloudy drainage?",
+    "back": "Contact the surgical team promptly for assessment. These changes may indicate a wound infection.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 203,
+    "chapter": 5,
+    "source_question_id": 254,
+    "front": "Why can a scar stay red and firm for weeks after surgery?",
+    "back": "Scar remodeling continues after the surface closes. Collagen organization and blood-vessel changes can alter the scar over time.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 204,
+    "chapter": 5,
+    "source_question_id": 291,
+    "front": "Why should a newly closed wound be protected from heavy stretching?",
+    "back": "The surface may close before collagen has reorganized and tensile strength has recovered. Pulling can widen or disrupt the healing wound.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 205,
+    "chapter": 5,
+    "source_question_id": 495,
+    "front": "How long can a scar continue to mature after a wound closes?",
+    "back": "Scar remodeling can continue for months or longer. The pace and final appearance vary by person, site, and healing conditions.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 206,
+    "chapter": 5,
+    "source_question_id": 823,
+    "front": "Does firmness alone prove that a healing wound is infected?",
+    "back": "No. Firmness can occur during scar remodeling; assess it with symptoms and the full wound examination.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 207,
+    "chapter": 5,
+    "source_question_id": 6,
+    "front": "What happens during the proliferative phase of wound healing?",
+    "back": "Fibroblasts make matrix, new vessels form, granulation tissue fills the wound, and keratinocytes restore the surface. Myofibroblasts also help contract the wound.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 208,
+    "chapter": 5,
+    "source_question_id": 10,
+    "front": "What complication may cause rapidly enlarging, tense swelling with fresh bleeding and increasing pain after surgery?",
+    "back": "A postoperative hematoma is a concern. It needs prompt assessment because accumulated blood can disrupt closure or threaten tissue perfusion.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 209,
+    "chapter": 5,
+    "source_question_id": 19,
+    "front": "What can a cool, dusky flap with increasing swelling and new pain indicate?",
+    "back": "The flap may have impaired perfusion or venous congestion. Pressure, tension, or a fluid collection may contribute and needs prompt clinical assessment.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 210,
+    "chapter": 5,
+    "source_question_id": 36,
+    "front": "Which phase of wound healing continues to reorganize collagen after the surface closes?",
+    "back": "Remodeling. It reorganizes and strengthens the wound matrix over an extended period, but the scar may not regain the strength of uninjured skin.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 211,
+    "chapter": 5,
+    "source_question_id": 100,
+    "front": "Why can a healed surgical scar remain weaker than nearby uninjured skin?",
+    "back": "Collagen reorganizes during remodeling, but the original skin structure is not fully restored. Scar strength improves over time without returning completely to normal.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 212,
+    "chapter": 5,
+    "source_question_id": 111,
+    "front": "What is the purpose of follow-up after a skin procedure?",
+    "back": "Follow-up lets the team assess healing and identify problems such as infection, wound separation, or sensory changes early.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 213,
+    "chapter": 3,
+    "source_question_id": 161,
+    "front": "Why may a surgeon close deeper tissue before placing superficial sutures?",
+    "back": "Layered closure can reduce dead space and distribute tension away from the skin edges. The superficial sutures then align the epidermis.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 214,
+    "chapter": 5,
+    "source_question_id": 193,
+    "front": "Why use a nonadherent contact layer on a healing wound?",
+    "back": "It protects new tissue and reduces sticking, which can limit trauma when the dressing is changed.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 215,
+    "chapter": 5,
+    "source_question_id": 211,
+    "front": "What happens to collagen during scar remodeling?",
+    "back": "Collagen is reorganized as the scar matures. This can change its color, firmness, contour, and strength over time.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 216,
+    "chapter": 5,
+    "source_question_id": 218,
+    "front": "What should a patient do if a surgical wound develops spreading redness, warmth, tenderness, and fever?",
+    "back": "Arrange prompt clinical assessment for possible infection. Fever with worsening local symptoms needs timely evaluation.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 217,
+    "chapter": 5,
+    "source_question_id": 221,
+    "front": "Why are wound-healing phases described as overlapping?",
+    "back": "Clotting, inflammation, tissue growth, and collagen remodeling can occur at the same time, even though each phase has characteristic processes.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 218,
+    "chapter": 5,
+    "source_question_id": 274,
+    "front": "Does a closed wound have full strength as soon as its edges meet?",
+    "back": "No. Surface closure happens before collagen maturation and full tensile strength return, so the area still needs protection from excessive pulling.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 219,
+    "chapter": 5,
+    "source_question_id": 314,
+    "front": "Does inflammation after a clean incision always mean infection?",
+    "back": "No. Early inflammation is a normal part of repair. Increasing pain, spreading redness, warmth, pus, or fever can signal a problem and needs assessment.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 220,
+    "chapter": 5,
+    "source_question_id": 340,
+    "front": "Why can a wound look closed before it has regained strength?",
+    "back": "Skin coverage can return before collagen has reorganized and strengthened the repair. The wound may still be vulnerable to tension.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 221,
+    "chapter": 5,
+    "source_question_id": 368,
+    "front": "Which cells produce collagen during wound healing?",
+    "back": "Fibroblasts produce collagen and other parts of the extracellular matrix that support the repairing tissue.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 222,
+    "chapter": 5,
+    "source_question_id": 373,
+    "front": "Can itching occur around a closed wound during healing?",
+    "back": "Yes. Itching can occur as a wound heals. Follow the care instructions and contact the clinician if warning signs such as spreading redness, drainage, fever, or worsening pain appear.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 223,
+    "chapter": 5,
+    "source_question_id": 397,
+    "front": "What is granulation tissue, and what can it look like?",
+    "back": "It is new vascular connective tissue that fills a healing wound. It often appears moist and red or pink.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 224,
+    "chapter": 5,
+    "source_question_id": 403,
+    "front": "What helps stop bleeding soon after a wound is created?",
+    "back": "Blood-vessel constriction, platelet activity, and clot formation begin hemostasis and help limit blood loss.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 225,
+    "chapter": 5,
+    "source_question_id": 414,
+    "front": "Does a thin pink rim around a healing incision alone prove infection?",
+    "back": "No. Interpret the color with symptoms and the full wound assessment; a thin pink rim by itself does not establish infection.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 226,
+    "chapter": 5,
+    "source_question_id": 453,
+    "front": "What does re-epithelialization mean in wound healing?",
+    "back": "It is the restoration of an epithelial surface across a wound as keratinocytes migrate over it.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 227,
+    "chapter": 5,
+    "source_question_id": 463,
+    "front": "Which cells help contract a wound during repair?",
+    "back": "Myofibroblasts help draw wound edges together. Excessive contraction near an eyelid, nostril, lip, finger, or joint can affect function.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 228,
+    "chapter": 5,
+    "source_question_id": 484,
+    "front": "Does a firm scar without warmth, drainage, fever, or worsening pain establish infection?",
+    "back": "No. Firmness alone does not prove infection; assess the scar together with symptoms and examination findings.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 229,
+    "chapter": 5,
+    "source_question_id": 508,
+    "front": "What should a patient do about rapidly worsening redness, warmth, pain, and pus from a surgical wound?",
+    "back": "Seek prompt clinical assessment for possible infection. Extra cleansing at home is not a substitute for evaluation of worsening symptoms.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 230,
+    "chapter": 5,
+    "source_question_id": 543,
+    "front": "Can scar remodeling continue after the incision closes?",
+    "back": "Yes. Collagen can continue to reorganize for months as the scar matures.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 231,
+    "chapter": 5,
+    "source_question_id": 563,
+    "front": "Does a closed skin surface mean the wound has regained full strength?",
+    "back": "No. Collagen organization and tensile strength continue to improve during remodeling, and scar tissue may remain weaker than uninjured skin.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 232,
+    "chapter": 5,
+    "source_question_id": 573,
+    "front": "How can repeated friction or trauma affect a healing wound?",
+    "back": "It can interrupt repair, damage new tissue, and delay healing. Protect the area as directed.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 233,
+    "chapter": 5,
+    "source_question_id": 613,
+    "front": "What happens when a wound heals by secondary intention?",
+    "back": "The wound is left open; granulation tissue fills the defect, epithelium grows across it, and contraction helps reduce its size. Healing usually takes longer than primary closure.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 234,
+    "chapter": 5,
+    "source_question_id": 673,
+    "front": "What role does fibrin play soon after tissue injury?",
+    "back": "Fibrin is part of the early clot and provides a temporary matrix that supports the repair process.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 235,
+    "chapter": 5,
+    "source_question_id": 713,
+    "front": "How does wound strength change during healing?",
+    "back": "Strength develops gradually as collagen is deposited and remodeled. It does not fully return to the strength of uninjured skin.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 236,
+    "chapter": 5,
+    "source_question_id": 723,
+    "front": "Why is collagen important in a healing wound?",
+    "back": "Collagen is a major part of the connective-tissue matrix that supports repair and scar formation.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 237,
+    "chapter": 5,
+    "source_question_id": 743,
+    "front": "Does wound remodeling stop when the outer skin closes?",
+    "back": "No. Collagen continues to reorganize and scar strength can continue to change after surface closure.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 238,
+    "chapter": 5,
+    "source_question_id": 783,
+    "front": "What does it mean to approximate wound edges?",
+    "back": "It means bringing the edges of the wound together, usually with sutures, staples, or adhesive for primary closure.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 239,
+    "chapter": 5,
+    "source_question_id": 793,
+    "front": "How can collagen remodeling change a scar over time?",
+    "back": "It reorganizes the scar matrix as the wound matures, which can change the scar’s structure and strength after closure.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 240,
+    "chapter": 5,
+    "source_question_id": 798,
+    "front": "What should a patient do if worsening wound pain, redness, pus, and fever develop after surgery?",
+    "back": "Seek prompt clinical assessment for possible infection. Fever with worsening wound symptoms needs timely evaluation.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 241,
+    "chapter": 5,
+    "source_question_id": 15,
+    "front": "What should a patient do about worsening pain, warmth, spreading redness, cloudy drainage, and fever after surgery?",
+    "back": "Contact the surgical team promptly for assessment of possible infection. Do not wait or self-treat with leftover antibiotics.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 242,
+    "chapter": 5,
+    "source_question_id": 24,
+    "front": "How should a dressing be adjusted when a wound is drying out but the surrounding skin is soggy?",
+    "back": "Choose a dressing that maintains a suitable moist wound bed while managing excess drainage to prevent maceration of the surrounding skin.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 243,
+    "chapter": 5,
+    "source_question_id": 54,
+    "front": "Why may a sutured wound still need a dressing?",
+    "back": "A dressing can protect the closed wound from friction and help manage small amounts of drainage during early healing.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 244,
+    "chapter": 5,
+    "source_question_id": 59,
+    "front": "What should be done when spreading redness, increasing wound pain, and fever develop after surgery?",
+    "back": "Arrange urgent clinical assessment for possible significant infection, especially when symptoms are worsening.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 245,
+    "chapter": 5,
+    "source_question_id": 74,
+    "front": "What is secondary-intention healing?",
+    "back": "An open wound heals from its base and edges as granulation tissue fills it, epithelium grows across it, and contraction reduces its area.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 246,
+    "chapter": 5,
+    "source_question_id": 94,
+    "front": "When is a wound culture useful when infection is suspected?",
+    "back": "A culture is useful when the result is likely to guide care. Decide based on the wound examination and the patient’s condition.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 247,
+    "chapter": 5,
+    "source_question_id": 196,
+    "front": "What should be done when a postoperative wound is worsening and the patient has fever and feels unwell?",
+    "back": "Arrange urgent assessment for possible infection and systemic illness. Worsening redness, fever, pain, and feeling unwell need timely evaluation.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 248,
+    "chapter": 5,
+    "source_question_id": 257,
+    "front": "Should a patient wait a week when wound redness, pain, warmth, and fever are getting worse?",
+    "back": "No. Arrange prompt clinical assessment because worsening local symptoms with fever may indicate infection.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 249,
+    "chapter": 5,
+    "source_question_id": 260,
+    "front": "Why protect a healing wound from repeated friction?",
+    "back": "New tissue is delicate, and repeated rubbing can disrupt repair. Use the dressing and activity plan recommended for the wound.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 250,
+    "chapter": 5,
+    "source_question_id": 261,
+    "front": "How does wound contraction affect a wound healing by secondary intention?",
+    "back": "Contraction can reduce the open area, but excessive contraction may distort nearby structures or affect function.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 251,
+    "chapter": 6,
+    "source_question_id": 52,
+    "front": "What should be clarified before choosing a local anesthetic when a patient reports a severe reaction to a past dental injection?",
+    "back": "Clarify the symptoms and the medication involved, and review the record before making an anesthetic plan. Different reactions have different causes and risks.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 252,
+    "chapter": 6,
+    "source_question_id": 856,
+    "front": "How should a history of poor wound healing affect procedural planning?",
+    "back": "Review possible healing factors and tailor the plan and follow-up to the patient. The history alone does not determine the outcome.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 253,
+    "chapter": 3,
+    "source_question_id": 39,
+    "front": "Which nerve injury can cause shoulder droop and a weak shrug after a procedure in the posterior triangle of the neck?",
+    "back": "Injury to the spinal accessory nerve can weaken the trapezius, causing shoulder droop and a weak shrug. New weakness after a procedure should be assessed promptly.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 254,
+    "chapter": 6,
+    "source_question_id": 61,
+    "front": "Why may local anesthetic be injected in measured increments with aspiration when appropriate?",
+    "back": "This technique may reduce intravascular injection risk and help the clinician recognize toxicity symptoms early.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 255,
+    "chapter": 6,
+    "source_question_id": 77,
+    "front": "What should the team do if required electrosurgery equipment or fire-safety supplies are missing?",
+    "back": "Pause the procedure until required equipment and safety checks are in place.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 256,
+    "chapter": 6,
+    "source_question_id": 107,
+    "front": "What must be addressed before using electrosurgery near supplemental oxygen?",
+    "back": "Complete the fire-risk assessment and coordinate the oxygen and device safety plan before activation.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 257,
+    "chapter": 6,
+    "source_question_id": 222,
+    "front": "Why should the team check that procedure supplies are ready before skin surgery?",
+    "back": "Having the appropriate supplies ready supports organized and safe care.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 258,
+    "chapter": 6,
+    "source_question_id": 287,
+    "front": "What should the team do when a patient reports taking a different medication dose than planned before an elective procedure?",
+    "back": "Pause and review the medication and dose with the responsible clinician because the change may affect procedural risk.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 259,
+    "chapter": 6,
+    "source_question_id": 348,
+    "front": "When should electrosurgery begin if its fire-risk check near supplemental oxygen is incomplete?",
+    "back": "It should not begin until the fire-safety assessment and plan are complete.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 260,
+    "chapter": 6,
+    "source_question_id": 407,
+    "front": "What should happen when the allergy list conflicts with the planned local anesthetic?",
+    "back": "Pause and reconcile the allergy information before giving the medication.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 261,
+    "chapter": 6,
+    "source_question_id": 462,
+    "front": "What should a clinician do when a patient reports a new supplement that may affect bleeding?",
+    "back": "Identify the product and review it with the patient’s medication history before giving advice or changing the plan.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 262,
+    "chapter": 6,
+    "source_question_id": 486,
+    "front": "What should happen if an antibiotic allergy has not been reviewed before a planned dose?",
+    "back": "Pause and review the allergy and medication plan before administration.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 263,
+    "chapter": 6,
+    "source_question_id": 525,
+    "front": "What should the team do when the planned procedure does not match the signed consent?",
+    "back": "Stop and resolve the discrepancy before proceeding.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 264,
+    "chapter": 6,
+    "source_question_id": 545,
+    "front": "What should happen if a prepared syringe dose differs from the medication order?",
+    "back": "Hold administration and reconcile the dose with the order before giving it.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 265,
+    "chapter": 6,
+    "source_question_id": 555,
+    "front": "Can a medication be injected if the syringe label is missing and its contents are unknown?",
+    "back": "No. Do not inject until the medication and dose have been verified.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 266,
+    "chapter": 6,
+    "source_question_id": 575,
+    "front": "What should a clinician do when the chart lists a severe local-anesthetic allergy but the patient recalls tolerating a similar drug?",
+    "back": "Clarify the prior reaction and the medication involved before deciding whether to use an anesthetic.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 267,
+    "chapter": 6,
+    "source_question_id": 612,
+    "front": "What should be reviewed after a patient accidentally takes an extra dose of a prescribed blood thinner before a procedure?",
+    "back": "Review the medication, dose, reason for use, and procedural bleeding risk with the responsible clinician before proceeding.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 268,
+    "chapter": 6,
+    "source_question_id": 635,
+    "front": "What should the team do when a patient reports a new, unclear medication allergy before local anesthetic is given?",
+    "back": "Pause and clarify the reaction and suspected medication before administration.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 269,
+    "chapter": 6,
+    "source_question_id": 642,
+    "front": "What should be documented when a patient already has numbness near a previously injured nerve?",
+    "back": "Assess and document baseline sensation so it can inform the procedure plan and later comparison.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 270,
+    "chapter": 6,
+    "source_question_id": 645,
+    "front": "What should the team do when a patient reports a severe allergy to the antiseptic planned for skin preparation?",
+    "back": "Do not apply it. Assess the allergy and select an appropriate alternative before preparation.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 271,
+    "chapter": 6,
+    "source_question_id": 675,
+    "front": "What should happen when the procedure listed on the room board conflicts with the consent and schedule?",
+    "back": "Pause and reconcile the intended procedure before starting.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 272,
+    "chapter": 6,
+    "source_question_id": 695,
+    "front": "How should staff handle an unlabeled medication whose contents cannot be confirmed?",
+    "back": "Do not use it. Isolate it according to clinic policy and obtain medication that can be verified.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 273,
+    "chapter": 6,
+    "source_question_id": 705,
+    "front": "What should be assessed when a patient who drove to clinic reports taking a sedating medication before a procedure?",
+    "back": "Assess alertness and safety, then decide whether it is appropriate to proceed and how the patient will get home.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 274,
+    "chapter": 6,
+    "source_question_id": 715,
+    "front": "How should a drowsy patient who took a sedative with alcohol the night before an elective procedure be managed?",
+    "back": "Assess the patient and delay the elective procedure if safety is uncertain.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 275,
+    "chapter": 6,
+    "source_question_id": 745,
+    "front": "What should a clinician consider before advising a patient to change aspirin use before a procedure?",
+    "back": "Review why the patient takes aspirin, the full medication history, and the procedure’s risks. The patient should not stop it independently.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 276,
+    "chapter": 6,
+    "source_question_id": 765,
+    "front": "What should be done if a patient is allergic to the topical antibiotic listed in wound-care instructions?",
+    "back": "Review the allergy and choose an appropriate alternative rather than recommending the listed product.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 277,
+    "chapter": 6,
+    "source_question_id": 795,
+    "front": "What should the team do if the patient says the marked site is not the lesion discussed during consent?",
+    "back": "Stop and verify the intended site with the patient and responsible clinician before proceeding.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 278,
+    "chapter": 6,
+    "source_question_id": 805,
+    "front": "What should happen when a patient reports a medication change after consent but before local anesthetic is given?",
+    "back": "Pause and review the new medication and its indication because it may affect procedure planning.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 279,
+    "chapter": 5,
+    "source_question_id": 884,
+    "front": "Which skin layer forms the barrier that helps limit water loss?",
+    "back": "The epidermis forms the skin’s outer barrier and helps limit water loss.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 280,
+    "chapter": 6,
+    "source_question_id": 937,
+    "front": "What should be assessed when a wound edge becomes discolored after a tight dressing?",
+    "back": "Assess the pressure, circulation to the area, and wound condition, then arrange appropriate clinical review.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 281,
+    "chapter": 6,
+    "source_question_id": 950,
+    "front": "What should the team do if it cannot confirm that an allergy check was completed before a medication is given?",
+    "back": "Pause administration and verify the allergy status first.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 282,
+    "chapter": 6,
+    "source_question_id": 960,
+    "front": "What should be clarified when allergy information is missing before a local anesthetic?",
+    "back": "Clarify the patient’s allergy and reaction history before administering the medication.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 283,
+    "chapter": 6,
+    "source_question_id": 964,
+    "front": "What are the main roles of sensory and autonomic nerve fibers in the skin?",
+    "back": "Cutaneous nerves carry sensation and support some involuntary skin functions, including autonomic responses.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 284,
+    "chapter": 6,
+    "source_question_id": 967,
+    "front": "What should a clinician do when a patient cannot identify a supplement taken before surgery?",
+    "back": "Clarify the product as much as possible and consider its safety implications before finalizing the plan.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 285,
+    "chapter": 1,
+    "source_question_id": 984,
+    "front": "What distinguishes glabrous skin on the palm from hair-bearing skin?",
+    "back": "Glabrous palm skin lacks hair follicles and sebaceous glands. Its thick, hairless surface is adapted for grip.",
+    "domain": "anatomy_and_safety"
+  },
+  {
+    "id": 286,
+    "chapter": 6,
+    "source_question_id": 999,
+    "front": "What should the team do if a patient withdraws consent immediately before a procedure?",
+    "back": "Stop and discuss the patient’s decision. Do not proceed while consent is withdrawn.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 287,
+    "chapter": 6,
+    "source_question_id": 21,
+    "front": "What complication may cause metallic taste, ringing in the ears, and agitation during local-anesthetic injection?",
+    "back": "These may be early neurologic signs of local-anesthetic systemic toxicity (LAST). Stop injecting and follow the clinic’s emergency response protocol.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 288,
+    "chapter": 6,
+    "source_question_id": 29,
+    "front": "What should a healthcare worker do immediately after a needlestick from an instrument used during a procedure?",
+    "back": "Wash the area with soap and water, report the exposure promptly, and follow the workplace exposure-assessment process. Do not squeeze or aggressively scrub the site.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 289,
+    "chapter": 6,
+    "source_question_id": 47,
+    "front": "What should the team do when the consent form and marked surgical site do not match?",
+    "back": "Pause and resolve the discrepancy with the patient and responsible clinician before making an incision.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 290,
+    "chapter": 3,
+    "source_question_id": 71,
+    "front": "What movement may be weakened by injury to the temporal branch of the facial nerve near the lateral brow?",
+    "back": "Forehead elevation and brow raising may be affected because this branch supplies muscles that raise the brow and forehead.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 291,
+    "chapter": 3,
+    "source_question_id": 81,
+    "front": "Which facial area may lose sensation if the infraorbital nerve is injured?",
+    "back": "Sensation over parts of the cheek and upper lip may be affected. The infraorbital nerve is a sensory branch of the maxillary division of the trigeminal nerve.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 292,
+    "chapter": 6,
+    "source_question_id": 102,
+    "front": "What should a patient taking an anticoagulant do before changing or skipping a dose for skin surgery?",
+    "back": "Discuss the medication and its indication with the treating clinician, who can coordinate a plan with the prescriber. Do not stop it independently because both bleeding and clotting risks matter.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 293,
+    "chapter": 3,
+    "source_question_id": 121,
+    "front": "What do the motor branches of the facial nerve control?",
+    "back": "They control muscles of facial expression. The specific movement affected depends on which branch is injured.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 294,
+    "chapter": 6,
+    "source_question_id": 127,
+    "front": "What should the team do when a patient scheduled for elective surgery reports a new medication and a recent fainting episode?",
+    "back": "Pause and communicate the updated history to the responsible clinician because both details may affect procedural safety.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 295,
+    "chapter": 6,
+    "source_question_id": 147,
+    "front": "What should happen if a patient says the consent discussion did not cover a noticeable scar or treatment alternatives?",
+    "back": "Pause and give the patient a chance to discuss relevant risks and alternatives before proceeding.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 296,
+    "chapter": 6,
+    "source_question_id": 157,
+    "front": "What toxicity should be suspected when dizziness and tinnitus during local-anesthetic injection progress to a seizure?",
+    "back": "Suspect local-anesthetic systemic toxicity (LAST). Stop the injection, activate emergency support, and follow the current LAST protocol.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 297,
+    "chapter": 3,
+    "source_question_id": 171,
+    "front": "What facial movement can be affected by injury to the marginal mandibular branch of the facial nerve?",
+    "back": "Movement of the lower lip can be weakened, which may cause asymmetry during facial expression.",
+    "domain": "surgical_techniques_and_reconstruction"
+  },
+  {
+    "id": 298,
+    "chapter": 6,
+    "source_question_id": 177,
+    "front": "What should the team do if the patient says the marked site is on the wrong side?",
+    "back": "Stop and resolve the site discrepancy with the patient and responsible clinician before the procedure begins.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 299,
+    "chapter": 6,
+    "source_question_id": 187,
+    "front": "What emergency should be suspected when hives, wheezing, and facial swelling develop soon after medication?",
+    "back": "A serious allergic reaction, including possible anaphylaxis, should be suspected. Activate the emergency response and follow the clinic protocol.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 300,
+    "chapter": 6,
+    "source_question_id": 207,
+    "front": "What should be clarified before medication is given to a patient who reports a severe reaction during a past procedure?",
+    "back": "Clarify the previous medication and reaction, then make a safe plan before administering medication.",
+    "domain": "wound_healing_and_complications"
+  },
+  {
+    "id": 301,
+    "chapter": 7,
+    "source_question_id": 62,
+    "front": "What should be checked before interpreting a Mohs section with weak staining and uncertain orientation?",
+    "back": "Check the specimen map, tissue quality, orientation, and slide before calling a margin involved or clear. If an area cannot be interpreted reliably, resolve that limitation first.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 302,
+    "chapter": 7,
+    "source_question_id": 114,
+    "front": "Can a Mohs stage be called clear if a fold hides part of the true peripheral margin?",
+    "back": "No. The obscured area must be made interpretable before clearance can be declared; a hidden margin is not a clear margin.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 303,
+    "chapter": 7,
+    "source_question_id": 192,
+    "front": "What must be confirmed before declaring a Mohs stage clear when tissue may be missing from the section?",
+    "back": "Confirm that the full relevant margin is present and adequately examined. Resolve missing tissue or uncertain flattening before calling the margin clear.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 304,
+    "chapter": 7,
+    "source_question_id": 203,
+    "front": "How do a basal cell carcinoma’s location and poorly defined border affect treatment planning?",
+    "back": "They can increase the importance of risk assessment, margin control, and tissue preservation. Histologic subtype is considered alongside the site and clinical border; no single feature alone selects treatment.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 305,
+    "chapter": 7,
+    "source_question_id": 248,
+    "front": "What factors should guide the choice of surgery for a skin cancer on a high-risk facial site?",
+    "back": "Consider tumor type, location, size, borders, histology, recurrence, patient risk, and tissue-sparing needs. A high-risk site does not mean Mohs is automatically right for every tumor.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 306,
+    "chapter": 7,
+    "source_question_id": 30,
+    "front": "How can differences in tumor size and follow-up time distort a comparison of recurrence between treatments?",
+    "back": "They may confound the comparison: tumor size and follow-up can affect recurrence independently of the treatment. An observational study with unequal groups cannot establish a treatment effect from the difference alone.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 307,
+    "chapter": 7,
+    "source_question_id": 164,
+    "front": "How does the Mohs map help the surgeon locate residual tumor across stages?",
+    "back": "It links each slide to a specific area of the patient’s tissue. If tumor is found, the map helps guide another stage to the corresponding area.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 308,
+    "chapter": 7,
+    "source_question_id": 199,
+    "front": "How should pathology findings be discussed when planning the next step after excision?",
+    "back": "Review the report with the tumor type, margin status, site, and patient’s circumstances. Explain the reasonable options and why each may fit the case.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 309,
+    "chapter": 7,
+    "source_question_id": 279,
+    "front": "What features may support discussing margin-controlled surgery for a recurrent, poorly defined facial skin cancer?",
+    "back": "Recurrence, poorly defined borders, facial location, prior treatment, and tumor features may support considering margin control and tissue preservation. The choice still depends on current guidance and the patient’s situation.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 310,
+    "chapter": 7,
+    "source_question_id": 294,
+    "front": "How does a Mohs map guide targeted removal during additional stages?",
+    "back": "It shows where a positive area on a slide came from. The surgeon can use that location to remove additional tissue from the involved area rather than enlarging the entire wound uniformly.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 311,
+    "chapter": 7,
+    "source_question_id": 303,
+    "front": "What does tumor in one mapped area mean when the other examined Mohs sections appear clear?",
+    "back": "The mapped area remains involved and may need another targeted stage. Clear findings elsewhere do not make that positive area negative.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 312,
+    "chapter": 7,
+    "source_question_id": 363,
+    "front": "What is the main purpose of examining mapped tissue in stages during Mohs surgery?",
+    "back": "The surgeon assesses the margins during treatment and removes additional tissue only where tumor remains. This aims to confirm clearance while conserving uninvolved tissue.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 313,
+    "chapter": 7,
+    "source_question_id": 380,
+    "front": "What does a negative margin tell you, and what does it not guarantee?",
+    "back": "It means tumor was not identified at the margin that was assessed. It does not guarantee that recurrence is impossible, so appropriate follow-up remains important.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 314,
+    "chapter": 7,
+    "source_question_id": 422,
+    "front": "Why is lesion diameter alone not enough to judge skin cancer risk?",
+    "back": "Risk assessment can also depend on location, histology, border definition, recurrence, and patient factors. A small lesion may still have important high-risk features.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 315,
+    "chapter": 7,
+    "source_question_id": 445,
+    "front": "How should treatment planning balance an aggressive tumor near the eyelid with the need to preserve function?",
+    "back": "Assess tumor risk and the margin-control needed while protecting eyelid function and nearby tissue. The tumor, site, and patient circumstances guide the treatment choice.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 316,
+    "chapter": 7,
+    "source_question_id": 475,
+    "front": "How can a higher-risk tumor subtype affect care after excision?",
+    "back": "Subtype may affect risk assessment and decisions about further care or follow-up. Interpret it together with the site, margin findings, and the full pathology report.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 317,
+    "chapter": 7,
+    "source_question_id": 696,
+    "front": "What should guide management when a skin cancer has an involved margin?",
+    "back": "Review the tumor type, site, pathology details, specimen orientation, prior treatment, and patient factors. Further treatment is generally considered, but the specific plan depends on the case.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 318,
+    "chapter": 7,
+    "source_question_id": 26,
+    "front": "What does tumor at an inked peripheral margin mean, and how can specimen orientation help?",
+    "back": "Tumor at the examined edge is a positive margin. Orientation can map that edge back to the patient and help plan where additional treatment may be needed.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 319,
+    "chapter": 7,
+    "source_question_id": 72,
+    "front": "How is a close margin different from a positive margin?",
+    "back": "A close margin has tumor near, but not at, the examined inked edge; a positive margin has tumor at the edge. The next step depends on tumor features, site, and clinical context.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 320,
+    "chapter": 7,
+    "source_question_id": 98,
+    "front": "What should be reviewed before planning care for a recurrent skin cancer near the nose?",
+    "back": "Review prior pathology and treatment, the current lesion and biopsy, its location, reconstruction needs, and the patient’s goals. Use current guidance to choose an individualized plan.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 321,
+    "chapter": 7,
+    "source_question_id": 152,
+    "front": "How should a new biopsy that differs from an earlier report be handled?",
+    "back": "Assess the current lesion using its new pathology and clinical findings, then compare them with the prior report and history. Do not assume the old and new lesions are identical.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 322,
+    "chapter": 7,
+    "source_question_id": 162,
+    "front": "What does tumor at the deep margin mean when the peripheral margins are clear?",
+    "back": "The deep margin is involved, even though the sampled peripheral margins are negative. Each margin is a separate finding and should be reviewed in context.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 323,
+    "chapter": 7,
+    "source_question_id": 172,
+    "front": "Does a healed wound prove that a skin cancer is fully removed when pathology shows a positive margin?",
+    "back": "No. Tumor at an examined edge is a positive margin, even if the surface has healed. Review the report and clinical context to plan further management.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 324,
+    "chapter": 7,
+    "source_question_id": 178,
+    "front": "What factors help individualize follow-up for a patient with several high-risk skin cancers?",
+    "back": "Consider tumor history, recurrence, immune status, current lesions, and current follow-up guidance. The appropriate plan can differ between patients.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 325,
+    "chapter": 7,
+    "source_question_id": 185,
+    "front": "What should be reviewed before deciding that no further care is needed when a deep margin is involved?",
+    "back": "Review the complete pathology report, specimen orientation or map, tumor features, site, and patient context. Tumor at the deep margin is an involved margin and needs clinical review.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 326,
+    "chapter": 7,
+    "source_question_id": 189,
+    "front": "How should perineural invasion in cutaneous squamous cell carcinoma affect planning?",
+    "back": "Treat it as a risk feature that needs review with current guidance. Nerve involvement, symptoms, tumor extent, and the patient’s situation may affect follow-up or the need for team review.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 327,
+    "chapter": 7,
+    "source_question_id": 252,
+    "front": "What does one mapped positive edge mean when the other examined edges are clear?",
+    "back": "The mapped edge still contains tumor and should be reviewed in the clinical context. The map helps identify its location for planning further management.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 328,
+    "chapter": 7,
+    "source_question_id": 272,
+    "front": "What should guide excision-margin planning for melanoma?",
+    "back": "Use the pathology, including tumor thickness, and current melanoma-specific recommendations. Visible diameter alone is not enough to select a margin.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 329,
+    "chapter": 7,
+    "source_question_id": 289,
+    "front": "How should one positive inked margin be interpreted when the other margins are negative?",
+    "back": "The specimen still has an involved margin. Use its orientation and the full pathology and clinical context to discuss the next step.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 330,
+    "chapter": 7,
+    "source_question_id": 299,
+    "front": "How should a history of multiple skin cancers affect surveillance planning?",
+    "back": "Consider prior tumors, recurrence, immune status, and current findings, then follow current guidance. Surveillance should reflect the individual patient’s risk.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 331,
+    "chapter": 7,
+    "source_question_id": 324,
+    "front": "What distinguishes a close margin from tumor at the margin?",
+    "back": "A close margin means tumor is near but not at the examined edge; tumor at the edge is a positive margin. Interpret the result with the tumor and patient context.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 332,
+    "chapter": 7,
+    "source_question_id": 342,
+    "front": "What does an involved deep margin mean when the sampled peripheral margins are negative?",
+    "back": "Tumor is present at the examined deep edge, so that margin is involved. The negative peripheral findings do not cancel the deep-margin result.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 333,
+    "chapter": 7,
+    "source_question_id": 345,
+    "front": "What should be done when a new lesion appears at a previously treated skin cancer site?",
+    "back": "Assess the new lesion using current examination and pathology when indicated, and review the prior treatment and records. A previous plan should not be repeated without reassessment.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 334,
+    "chapter": 7,
+    "source_question_id": 401,
+    "front": "What does a surgical margin refer to after a skin lesion is excised?",
+    "back": "It is an edge of the removed tissue that can be examined for tumor. It is not simply the visible edge of the lesion on the skin.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 335,
+    "chapter": 7,
+    "source_question_id": 406,
+    "front": "What should guide planning for a recurrent tumor at a previously treated site?",
+    "back": "Use the current examination and pathology, prior records, anatomic site, available options, and the patient’s goals. Recurrent disease needs an individualized plan.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 336,
+    "chapter": 7,
+    "source_question_id": 412,
+    "front": "Why does the same skin cancer diagnosis not always call for the same treatment?",
+    "back": "Tumor location, size, borders, histology, prior treatment, and patient health can change the balance of risks and benefits. Treatment should fit the specific case.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 337,
+    "chapter": 7,
+    "source_question_id": 451,
+    "front": "Why can basal cell carcinoma subtype matter when planning treatment?",
+    "back": "Subtype can inform local growth behavior and risk assessment. Consider it alongside the site, borders, prior treatment, and patient’s current findings.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 338,
+    "chapter": 7,
+    "source_question_id": 455,
+    "front": "Why does a positive margin still matter after the skin wound has healed?",
+    "back": "A positive margin means tumor was found at an examined tissue edge. Healing of the skin surface does not change that pathology result; review it to plan appropriate next steps.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 339,
+    "chapter": 7,
+    "source_question_id": 485,
+    "front": "Do negative margins from one excision apply to a separate lesion elsewhere on the body?",
+    "back": "No. Margin results apply to the specific specimen and site that were assessed; another lesion needs its own evaluation.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 340,
+    "chapter": 7,
+    "source_question_id": 511,
+    "front": "What does tumor clearance mean after margin assessment?",
+    "back": "It means no tumor was identified at the relevant margins that were adequately examined. Clearance does not guarantee that recurrence is impossible.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 341,
+    "chapter": 7,
+    "source_question_id": 556,
+    "front": "What should guide the next step after an initial excision has a positive margin?",
+    "back": "Review the pathology with the tumor features, site, orientation, prior care, and patient circumstances. Further management is generally considered, with the specific plan individualized.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 342,
+    "chapter": 7,
+    "source_question_id": 566,
+    "front": "Does a positive deep margin automatically require the same next procedure for every patient?",
+    "back": "No. A positive margin needs clinical review, but the plan depends on tumor type, site, prior treatment, pathology, and patient factors. Additional treatment is often considered.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 343,
+    "chapter": 7,
+    "source_question_id": 586,
+    "front": "What should be reviewed before choosing treatment for a facial skin cancer?",
+    "back": "Review the pathology subtype, site, prior treatment, tumor risk, and patient circumstances. These findings help match the plan to the case.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 344,
+    "chapter": 7,
+    "source_question_id": 602,
+    "front": "Can margin results from an earlier excision be applied to a new nearby lesion?",
+    "back": "No. Each lesion needs assessment based on its own examination and pathology when indicated. The earlier margin result only describes the specimen that was examined.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 345,
+    "chapter": 7,
+    "source_question_id": 606,
+    "front": "Why should pathology be reviewed before selecting a procedure for a skin tumor?",
+    "back": "The subtype and other pathology findings may affect tumor-risk assessment and treatment choice. Interpret them with the site, examination, and patient circumstances.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 346,
+    "chapter": 7,
+    "source_question_id": 616,
+    "front": "What should guide treatment planning for a recurrent tumor at a site where tissue preservation matters?",
+    "back": "Consider tumor histology and risk, prior treatment, the expected defect, nearby function, available options, and patient factors. Recurrence and a tissue-sensitive site do not by themselves dictate one procedure.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 347,
+    "chapter": 7,
+    "source_question_id": 626,
+    "front": "How should tumor control be balanced with function at a tissue-sensitive site?",
+    "back": "Choose a plan that addresses the tumor while preserving uninvolved tissue and function when possible. Margin needs, anatomy, reconstruction, and the patient’s situation all matter.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 348,
+    "chapter": 7,
+    "source_question_id": 662,
+    "front": "What should be reviewed when pathology reports an involved margin on an atypical lesion?",
+    "back": "Review the exact diagnosis, the involved edge, specimen orientation, site, and relevant guidance before deciding next steps. The phrase “atypical lesion” alone does not identify one treatment plan.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 349,
+    "chapter": 7,
+    "source_question_id": 666,
+    "front": "What factors should guide planning for a tumor in a high-risk site with poorly defined borders?",
+    "back": "Consider tumor type and behavior, border definition, margin-control needs, tissue preservation, nearby function, and patient preferences. Use current guidance and individualize the decision.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 350,
+    "chapter": 7,
+    "source_question_id": 672,
+    "front": "Why must an involved deep margin be reviewed even when peripheral margins are clear?",
+    "back": "The deep edge is a separate margin, and tumor there means that margin is involved. Negative peripheral margins do not make the deep margin clear.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 351,
+    "chapter": 8,
+    "source_question_id": 8,
+    "front": "How does selective photothermolysis help target a small blood vessel?",
+    "back": "It matches the wavelength and pulse duration to a target such as hemoglobin, aiming to heat the vessel while limiting heat spread into nearby tissue.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 352,
+    "chapter": 8,
+    "source_question_id": 18,
+    "front": "How can increasing laser spot size affect penetration into tissue?",
+    "back": "A larger spot can reduce lateral light scattering and may let more energy reach deeper tissue. The effect depends on the device and beam profile.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 353,
+    "chapter": 8,
+    "source_question_id": 34,
+    "front": "How does filtered intense pulsed light differ from a laser?",
+    "back": "IPL delivers filtered broadband light across a range of wavelengths. A laser generally delivers light in a narrower wavelength band.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 354,
+    "chapter": 8,
+    "source_question_id": 224,
+    "front": "What kind of light does an IPL device deliver, and how is that different from laser light?",
+    "back": "IPL delivers filtered broadband light across a range of wavelengths. Laser light generally has a narrower wavelength range.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 355,
+    "chapter": 8,
+    "source_question_id": 367,
+    "front": "What is selective photothermolysis?",
+    "back": "It uses a wavelength absorbed by a chosen target and a suitable pulse duration to heat that target while limiting heat spread to nearby tissue.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 356,
+    "chapter": 8,
+    "source_question_id": 547,
+    "front": "Why can hemoglobin be a target in vascular laser treatment?",
+    "back": "Hemoglobin absorbs selected wavelengths of light, allowing it to act as a chromophore in some vascular treatments.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 357,
+    "chapter": 8,
+    "source_question_id": 32,
+    "front": "Why can recent tanning affect laser hair-reduction planning?",
+    "back": "A tan increases epidermal melanin, which may absorb energy intended for follicular melanin and raise the risk of unwanted heating or pigment change. Reassess the skin and treatment plan.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 358,
+    "chapter": 8,
+    "source_question_id": 80,
+    "front": "What does laser fluence measure, and why is it not the only setting that matters?",
+    "back": "Fluence is energy delivered per unit area. Its effect depends on other parameters and on the target and the patient’s skin characteristics.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 359,
+    "chapter": 8,
+    "source_question_id": 93,
+    "front": "What principle guides matching wavelength and pulse duration to a vascular target?",
+    "back": "Selective photothermolysis uses light absorbed by the chosen target and a pulse suited to its heat loss, while aiming to limit injury to nearby tissue.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 360,
+    "chapter": 8,
+    "source_question_id": 263,
+    "front": "Why should a laser be selected for its target instead of choosing the highest energy setting?",
+    "back": "Wavelength, pulse duration, and fluence should fit the target and the patient’s tissue. More energy can increase injury without improving the result.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 361,
+    "chapter": 8,
+    "source_question_id": 517,
+    "front": "What role can melanin play during light-based treatment?",
+    "back": "Melanin is a chromophore that absorbs selected wavelengths. Epidermal melanin can also compete with the intended target for energy.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 362,
+    "chapter": 8,
+    "source_question_id": 577,
+    "front": "What factors help determine how a laser affects tissue?",
+    "back": "The wavelength, pulse duration, and target’s absorption all influence where energy is absorbed and how heat spreads.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 363,
+    "chapter": 8,
+    "source_question_id": 607,
+    "front": "What is a chromophore in laser treatment?",
+    "back": "A chromophore is a molecule or structure that absorbs light at particular wavelengths. Examples in skin include melanin, hemoglobin, and water.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 364,
+    "chapter": 8,
+    "source_question_id": 657,
+    "front": "What does fluence mean in laser treatment?",
+    "back": "Fluence is the energy delivered per unit area, often expressed in joules per square centimeter. It must be considered with the other treatment parameters.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 365,
+    "chapter": 8,
+    "source_question_id": 727,
+    "front": "What does pulse duration describe, and why does it matter?",
+    "back": "Pulse duration is how long energy is delivered. It affects how heat reaches the target and spreads into nearby tissue.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 366,
+    "chapter": 8,
+    "source_question_id": 27,
+    "front": "What should be checked before laser treatment of a recently tanned pigment spot that has not been confirmed benign?",
+    "back": "Assess the lesion before destructive cosmetic treatment and reassess the recently tanned skin. Epidermal melanin can absorb energy and compete with the intended target.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 367,
+    "chapter": 8,
+    "source_question_id": 175,
+    "front": "Why can different skin targets require lasers with different wavelengths?",
+    "back": "Different chromophores absorb light differently across wavelengths. The wavelength should be chosen for the intended target and treatment context.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 368,
+    "chapter": 8,
+    "source_question_id": 190,
+    "front": "Why should skin characteristics be considered before light-based treatment?",
+    "back": "Skin characteristics can affect the risk of pigment alteration. Device, wavelength, settings, and aftercare also affect risk.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 369,
+    "chapter": 8,
+    "source_question_id": 220,
+    "front": "What should be reassessed before light-based treatment after a patient develops a tan?",
+    "back": "Reassess skin condition and treatment risk before selecting settings. Recent tanning can change epidermal melanin and light absorption.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 370,
+    "chapter": 8,
+    "source_question_id": 234,
+    "front": "Why should a recently tanned patient’s skin be reassessed before pigment-targeting laser treatment?",
+    "back": "Epidermal melanin may compete with the intended target for energy. Reassess the skin and treatment risk before deciding whether to proceed.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 371,
+    "chapter": 8,
+    "source_question_id": 243,
+    "front": "Why should laser parameters be considered together rather than one at a time?",
+    "back": "Wavelength, pulse duration, and spot size interact with the target and the patient’s tissue. Changing one setting can alter both response and risk.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 372,
+    "chapter": 8,
+    "source_question_id": 320,
+    "front": "Does increasing fluence always improve a laser treatment result?",
+    "back": "No. Fluence must fit the target and the other device settings; excessive energy can cause burns, scarring, or pigment change.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 373,
+    "chapter": 8,
+    "source_question_id": 330,
+    "front": "Why can two similar-looking vascular lesions need different laser settings?",
+    "back": "Target depth, skin characteristics, device output, and other patient factors can differ. Settings should be chosen for the individual treatment.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 374,
+    "chapter": 8,
+    "source_question_id": 437,
+    "front": "How does radiofrequency treatment differ from a laser procedure?",
+    "back": "They use different forms of energy and interact with tissue through different mechanisms. The expected tissue effect depends on the device and treatment plan.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 375,
+    "chapter": 8,
+    "source_question_id": 447,
+    "front": "What should guide wavelength selection for a laser procedure?",
+    "back": "Choose a wavelength that interacts appropriately with the intended target, while considering surrounding skin and the patient’s characteristics.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 376,
+    "chapter": 8,
+    "source_question_id": 487,
+    "front": "How can pulse duration affect laser treatment?",
+    "back": "Pulse duration affects how energy is delivered and how heat spreads from the target into nearby tissue.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 377,
+    "chapter": 8,
+    "source_question_id": 527,
+    "front": "Why can tattoo pigments of different colors respond differently to laser treatment?",
+    "back": "Different pigment colors can absorb different wavelengths. The appropriate device depends on the ink and the patient’s skin and treatment history.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 378,
+    "chapter": 8,
+    "source_question_id": 757,
+    "front": "Why does wavelength matter when a laser is intended to target a chromophore?",
+    "back": "A chromophore absorbs some wavelengths more strongly than others. Wavelength choice affects how much light reaches and is absorbed by the target.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 379,
+    "chapter": 8,
+    "source_question_id": 767,
+    "front": "Why might pulse duration differ for different laser targets?",
+    "back": "Pulse duration changes the timing of energy delivery. It should be considered in relation to the target’s size and heat-loss behavior.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 380,
+    "chapter": 8,
+    "source_question_id": 65,
+    "front": "What factors affect laser-related pigment risk for a patient with darker skin?",
+    "back": "Skin type is one factor; device, wavelength, settings, cooling, and aftercare also affect risk. Assess and counsel each patient individually.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 381,
+    "chapter": 8,
+    "source_question_id": 70,
+    "front": "What should happen before cosmetic laser treatment of a changing pigmented lesion?",
+    "back": "Arrange appropriate diagnostic assessment before destructive treatment. Laser removal could destroy tissue needed to diagnose and stage a suspicious lesion.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 382,
+    "chapter": 8,
+    "source_question_id": 86,
+    "front": "Why should recent sun exposure and tanning be reviewed before treating a pigmented lesion with light?",
+    "back": "Recent tanning can change epidermal melanin and light absorption, which may alter treatment risk. Reassess the skin before choosing settings.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 383,
+    "chapter": 8,
+    "source_question_id": 145,
+    "front": "What should be done before considering laser removal of a recently changed pigmented lesion?",
+    "back": "Evaluate the changing lesion first. Destructive cosmetic treatment should wait until appropriate assessment has addressed the need for diagnosis.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 384,
+    "chapter": 8,
+    "source_question_id": 150,
+    "front": "Why should laser settings not be copied from another patient with a similar lesion?",
+    "back": "Skin type, target depth, device output, wavelength, pulse duration, and calibration can differ. Select and monitor parameters for the individual patient, target, and device.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 385,
+    "chapter": 8,
+    "source_question_id": 153,
+    "front": "How can cooling help during some laser procedures?",
+    "back": "Depending on the device and treatment, cooling can improve comfort or help protect surrounding skin from unwanted thermal injury.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 386,
+    "chapter": 8,
+    "source_question_id": 165,
+    "front": "What should be done when a patient develops a tan after laser treatment was planned?",
+    "back": "Reassess the skin and treatment risk before selecting whether to proceed. Recent tanning can change epidermal melanin and light absorption.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 387,
+    "chapter": 8,
+    "source_question_id": 204,
+    "front": "Can a laser treatment be selected from the device brand alone?",
+    "back": "No. Consider wavelength, target, pulse duration, skin characteristics, and treatment goals when selecting and setting the device.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 388,
+    "chapter": 8,
+    "source_question_id": 240,
+    "front": "Why should access to a laser treatment room be controlled while a laser is in use?",
+    "back": "People may be exposed to direct or reflected laser energy. Follow the facility safety plan, post required warnings, and ensure everyone in the room has eyewear suited to the device and wavelength.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 389,
+    "chapter": 8,
+    "source_question_id": 255,
+    "front": "What should a clinician reassess when a patient develops a tan after consultation for light-based treatment?",
+    "back": "Reassess the skin and treatment risk before deciding whether to proceed. Recent tanning may change epidermal melanin and the skin’s response to light.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 390,
+    "chapter": 8,
+    "source_question_id": 283,
+    "front": "What should guide laser planning for a vascular target when the patient has more epidermal melanin?",
+    "back": "Consider the target, patient’s skin, and device parameters together. Epidermal melanin may compete for energy, so choose settings with an appropriate safety margin.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 391,
+    "chapter": 8,
+    "source_question_id": 295,
+    "front": "Why should treatment risk be reassessed for a patient with more epidermal melanin and a recent tan?",
+    "back": "Skin type and recent tanning can affect light absorption and pigment-change risk. Reassess before choosing whether and how to proceed.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 392,
+    "chapter": 8,
+    "source_question_id": 310,
+    "front": "Why are wavelength and pulse duration matched to a vascular target in selective photothermolysis?",
+    "back": "The match aims to concentrate heat in the selected target while limiting heat spread into surrounding tissue. The treatment still depends on appropriate energy and device settings.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 393,
+    "chapter": 8,
+    "source_question_id": 315,
+    "front": "What should guide laser selection besides the visible color of a lesion?",
+    "back": "Consider the intended target, wavelength, pulse duration, spot size, and skin characteristics. A correct diagnosis is also needed before treatment.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 394,
+    "chapter": 8,
+    "source_question_id": 323,
+    "front": "How does matching pulse duration to a target’s thermal behavior help guide laser treatment?",
+    "back": "Pulse duration is selected in relation to how quickly the target loses heat, with the aim of limiting heat spread to nearby tissue. Other settings also affect the result.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 395,
+    "chapter": 8,
+    "source_question_id": 335,
+    "front": "What should be reassessed before light-based treatment after recent tanning?",
+    "back": "Reassess skin condition and treatment risk. Epidermal melanin and skin characteristics can affect light absorption and the risk of pigment change or injury.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 396,
+    "chapter": 8,
+    "source_question_id": 343,
+    "front": "Why is visible redness alone not enough to choose laser settings for a vascular target?",
+    "back": "Wavelength, pulse duration, and other parameters should fit the target and the patient’s skin characteristics. The visible appearance does not define the full treatment plan.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 397,
+    "chapter": 8,
+    "source_question_id": 383,
+    "front": "What eye protection is needed during laser treatment?",
+    "back": "Use protective eyewear appropriate to the device and wavelength for the patient and everyone in the room. Ordinary glasses and looking away are not adequate substitutes.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 398,
+    "chapter": 8,
+    "source_question_id": 398,
+    "front": "What should the team do if the available laser eyewear is labeled for a different wavelength range?",
+    "back": "Do not begin treatment. Obtain protective eyewear appropriate to the planned device and wavelength first.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 399,
+    "chapter": 8,
+    "source_question_id": 427,
+    "front": "How can cooling help during some laser treatments?",
+    "back": "Depending on the device and procedure, cooling may improve comfort or protect surrounding tissue from unwanted thermal injury.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 400,
+    "chapter": 8,
+    "source_question_id": 537,
+    "front": "What should be considered when choosing a laser wavelength for a target?",
+    "back": "Consider how the target’s chromophore absorbs light and how the surrounding skin may respond. Wavelength choice should fit the target and the individual patient.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 401,
+    "chapter": 9,
+    "source_question_id": 75,
+    "front": "What should a patient understand before receiving a dermal filler for facial folds?",
+    "back": "Filler products differ in duration, approved uses, reversibility, and risk. Explain realistic benefits, alternatives, possible complications, and whether repeat treatment may be needed.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 402,
+    "chapter": 9,
+    "source_question_id": 7,
+    "front": "What should be done immediately when severe pain, pale or mottled skin, and blurred vision begin during facial filler injection?",
+    "back": "Stop the injection and activate the urgent emergency response pathway. These symptoms may indicate vascular occlusion with threatened skin or vision and need immediate evaluation.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 403,
+    "chapter": 9,
+    "source_question_id": 37,
+    "front": "What should a patient do if swallowing or speaking becomes difficult and worsens after botulinum toxin treatment?",
+    "back": "Seek immediate medical assessment. New swallowing or speech difficulty may signal a serious effect beyond the injection area, even if the injection sites look normal.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 404,
+    "chapter": 9,
+    "source_question_id": 168,
+    "front": "What is the urgent concern when severe pain, pale skin, and blurred vision start during filler injection near the nose?",
+    "back": "These signs may indicate a serious vascular complication affecting skin or vision. Stop the injection and activate urgent emergency evaluation.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 405,
+    "chapter": 9,
+    "source_question_id": 213,
+    "front": "What new symptoms after botulinum toxin treatment need urgent medical attention?",
+    "back": "New trouble swallowing or breathing needs urgent assessment because toxin effects can rarely extend beyond the injection area.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 406,
+    "chapter": 9,
+    "source_question_id": 227,
+    "front": "What immediate response is needed when severe pain, mottling, and blurred vision occur after facial filler injection?",
+    "back": "Stop the injection and activate the urgent response for possible vascular occlusion. Vision symptoms require immediate emergency evaluation.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 407,
+    "chapter": 9,
+    "source_question_id": 297,
+    "front": "What should the injector do when severe pain, blurred vision, and pale skin develop during nasal filler injection?",
+    "back": "Stop injecting and activate urgent emergency assessment for possible vascular compromise. Do not wait for routine follow-up when vision is affected.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 408,
+    "chapter": 9,
+    "source_question_id": 45,
+    "front": "What should happen before a prescribed anticoagulant is changed for a cosmetic injection?",
+    "back": "Review why it was prescribed and weigh the procedure-specific risks. Coordinate any medication change with the prescribing clinician; the patient should not stop it on their own.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 409,
+    "chapter": 9,
+    "source_question_id": 112,
+    "front": "Why is sun protection important while skin heals after cosmetic resurfacing?",
+    "back": "Recently treated skin can be more sensitive to ultraviolet exposure and pigment change. Follow the clinician's wound-care and sun-protection instructions.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 410,
+    "chapter": 9,
+    "source_question_id": 116,
+    "front": "What should be discussed before resurfacing for someone with a history of hypertrophic scars?",
+    "back": "Review the scarring history and discuss individualized risks, expected benefits, and alternatives. A history of abnormal scars can affect procedure selection and healing.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 411,
+    "chapter": 9,
+    "source_question_id": 125,
+    "front": "What can an itchy rash shaped like a dressing adhesive suggest when the incision is closed and there is no fever or spreading warmth?",
+    "back": "It may be a contact reaction to the adhesive or another exposure. The rash pattern and the absence of infection signs help guide assessment.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 412,
+    "chapter": 9,
+    "source_question_id": 250,
+    "front": "Why should a history of keloids or other abnormal scars be discussed before elective resurfacing?",
+    "back": "That history may affect healing risk, counseling, and the choice of treatment or alternatives. It should be considered before the procedure is planned.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 413,
+    "chapter": 9,
+    "source_question_id": 392,
+    "front": "What should be reviewed before planning an injectable cosmetic procedure when medications and allergies are unknown?",
+    "back": "Complete a relevant health and medication history, including allergies and prior reactions. Then discuss realistic benefits, risks, and alternatives before deciding on treatment.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 414,
+    "chapter": 9,
+    "source_question_id": 38,
+    "front": "What does fractional resurfacing do to the skin surface?",
+    "back": "It treats microscopic zones while leaving intervening tissue untreated. It does not remove every point of the surface.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 415,
+    "chapter": 9,
+    "source_question_id": 46,
+    "front": "What should be planned before ablative resurfacing around the mouth for someone with a history of cold sores?",
+    "back": "Review the herpes history and arrange prevention or early-treatment planning according to the procedure and current guidance. Resurfacing can trigger a recurrence.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 416,
+    "chapter": 9,
+    "source_question_id": 55,
+    "front": "What should happen when a patient develops a new blister and worsening pain after laser treatment?",
+    "back": "Arrange prompt clinical assessment and defer further treatment. A blister with increasing pain may represent a treatment injury.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 417,
+    "chapter": 9,
+    "source_question_id": 357,
+    "front": "Why is sun protection included in recovery instructions after resurfacing?",
+    "back": "Recently treated skin may be more vulnerable to ultraviolet exposure and pigment changes. Sun protection supports safer healing but does not replace the rest of the wound-care plan.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 418,
+    "chapter": 9,
+    "source_question_id": 377,
+    "front": "How should a clinician respond to an advertisement promising permanent results from an energy-based cosmetic procedure?",
+    "back": "Set realistic expectations by explaining likely benefits, limitations, risks, and the possibility that results are not permanent. Do not promise an outcome that cannot be guaranteed.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 419,
+    "chapter": 9,
+    "source_question_id": 507,
+    "front": "How should a history of isotretinoin use be handled before a cosmetic procedure?",
+    "back": "Review the medication history and the planned procedure against current guidance and product instructions. Do not assume a single delay rule applies to every procedure.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 420,
+    "chapter": 9,
+    "source_question_id": 717,
+    "front": "Why should the device, settings, and treatment site be documented during an energy-based procedure?",
+    "back": "Documentation supports continuity, later review, and accurate records of the treatment delivered. Record details according to applicable policy.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 421,
+    "chapter": 9,
+    "source_question_id": 797,
+    "front": "What laser-treatment details should be recorded to support continuity and later review?",
+    "back": "Record the treatment site and device settings, along with other details required by policy. These notes help the care team understand what was delivered.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 422,
+    "chapter": 9,
+    "source_question_id": 60,
+    "front": "Why must laser eyewear be matched to the device's wavelength and optical hazard?",
+    "back": "Dark lenses alone do not prove protection. Eyewear must be appropriate for the specific device hazard to protect everyone exposed during treatment.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 423,
+    "chapter": 9,
+    "source_question_id": 99,
+    "front": "Should a chemical peel be applied over an open wound that has not been assessed?",
+    "back": "No. Assess the wound and defer the peel until the skin and treatment plan are appropriate; an open wound has a disrupted barrier.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 424,
+    "chapter": 9,
+    "source_question_id": 110,
+    "front": "How should electrosurgical mode and settings be selected?",
+    "back": "Match the device mode and settings to the task, equipment instructions, and operator training. No single mode is right for every procedure.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 425,
+    "chapter": 9,
+    "source_question_id": 129,
+    "front": "What should be clarified before laser hair reduction when a patient's medication list is incomplete and photosensitivity is possible?",
+    "back": "Identify the medication and assess its photosensitivity risk before proceeding. Medication-related sensitivity can change the safety assessment for light-based treatment.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 426,
+    "chapter": 9,
+    "source_question_id": 133,
+    "front": "What can an itchy rash limited to the area where an ointment was applied suggest?",
+    "back": "It may be a contact reaction to the topical product. A localized rash without pus or spreading redness should still be assessed in context.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 427,
+    "chapter": 9,
+    "source_question_id": 139,
+    "front": "Can laser hair reduction diagnose a changing dark spot?",
+    "back": "No. Hair reduction is a treatment, not a diagnostic test. A changing pigmented lesion needs appropriate diagnostic evaluation before cosmetic treatment.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 428,
+    "chapter": 9,
+    "source_question_id": 194,
+    "front": "Why does a longer laser wavelength not guarantee greater safety for every skin type?",
+    "back": "Risk depends on how the wavelength interacts with the target and tissue, as well as the device, settings, and patient characteristics. Wavelength is only one part of treatment planning.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 429,
+    "chapter": 9,
+    "source_question_id": 275,
+    "front": "What should an operator do if protective eyewear is rated for a different wavelength than the laser being used?",
+    "back": "Do not begin treatment with that eyewear. Obtain protection appropriate for the device's wavelength and hazard before proceeding.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 430,
+    "chapter": 9,
+    "source_question_id": 306,
+    "front": "What should a patient do after laser treatment if a painful blister and increasing redness develop?",
+    "back": "Arrange clinical assessment and postpone another session until the treatment area has been reviewed. These symptoms may indicate a treatment injury.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 431,
+    "chapter": 9,
+    "source_question_id": 405,
+    "front": "How should a history of dark marks after inflammation affect treatment for a facial pigment concern?",
+    "back": "Assess pigment-change risk and tailor the device, settings, counseling, and alternatives to the patient's skin characteristics. The risk can vary between people.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 432,
+    "chapter": 9,
+    "source_question_id": 417,
+    "front": "Why might a clinician use a test spot before treating a larger area with an energy-based device?",
+    "back": "In selected situations, a test spot can help assess the skin's response to the device and settings. It cannot guarantee that a complication will not occur.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 433,
+    "chapter": 9,
+    "source_question_id": 457,
+    "front": "Why may a laser room need a warning sign and controlled access during treatment?",
+    "back": "They help prevent unintended exposure to people who are not protected. Room controls should follow the device hazard and facility safety policy.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 434,
+    "chapter": 9,
+    "source_question_id": 466,
+    "front": "Why can recent tanning affect planning for a light-based cosmetic procedure?",
+    "back": "Recent ultraviolet exposure can change the skin's response and affect treatment risk. Assess the exposure and use current device guidance when deciding whether to proceed.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 435,
+    "chapter": 9,
+    "source_question_id": 477,
+    "front": "How do a chemical peel's agent and depth affect tissue response and recovery?",
+    "back": "Different agents and application conditions create different depths of injury. Greater depth can change the expected effect, healing time, and risk.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 436,
+    "chapter": 9,
+    "source_question_id": 496,
+    "front": "Why use smoke evacuation during a procedure that creates plume?",
+    "back": "Plume may contain particles and gases, so capturing it near its source helps control exposure. Follow the equipment and facility safety procedures.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 437,
+    "chapter": 9,
+    "source_question_id": 557,
+    "front": "Does epidermal cooling replace choosing a wavelength that matches the treatment target?",
+    "back": "No. Cooling may support comfort or protect the epidermis, while wavelength selection addresses how energy interacts with the target. They are separate parts of treatment planning.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 438,
+    "chapter": 9,
+    "source_question_id": 567,
+    "front": "What can cooling do during selected laser procedures?",
+    "back": "It may improve comfort or help protect the epidermis. Cooling does not replace suitable device, wavelength, or treatment settings.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 439,
+    "chapter": 9,
+    "source_question_id": 587,
+    "front": "Why might an operator adjust energy-based treatment parameters after observing an initial response?",
+    "back": "Response can vary with the target, skin, and device settings. Any adjustment should follow the device instructions, clinical judgment, and the operator's training.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 440,
+    "chapter": 9,
+    "source_question_id": 597,
+    "front": "Why should photosensitivity be reviewed before some light-based treatments?",
+    "back": "A condition or medication that increases photosensitivity can affect treatment risk and planning. Identify relevant factors before deciding whether to proceed.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 441,
+    "chapter": 9,
+    "source_question_id": 617,
+    "front": "How can closely spaced laser pulses increase tissue heating?",
+    "back": "Heat may accumulate when another pulse arrives before the tissue has cooled. Pulse timing and other settings should match the target, device instructions, and patient factors.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 442,
+    "chapter": 9,
+    "source_question_id": 627,
+    "front": "Why is eye protection important during laser treatment near the eyes, even for a small target?",
+    "back": "Reflected or scattered energy can still injure the eye. Use protection appropriate for the device and exposure hazard.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 443,
+    "chapter": 9,
+    "source_question_id": 637,
+    "front": "What is the purpose of epidermal cooling during some laser procedures?",
+    "back": "Cooling may reduce heat injury to surface tissue while the intended target is treated. Its use depends on the procedure and device.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 444,
+    "chapter": 9,
+    "source_question_id": 647,
+    "front": "What should be checked on a laser device before treatment begins?",
+    "back": "Check that the device and handpiece function as intended and that the selected settings fit the treatment plan. Follow the device instructions and safety procedures.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 445,
+    "chapter": 9,
+    "source_question_id": 667,
+    "front": "Why may an operator allow a cooling interval between laser pulses?",
+    "back": "An interval can allow heat to dissipate before the next pulse. Pulse spacing should be appropriate for the device, target, and treatment plan.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 446,
+    "chapter": 9,
+    "source_question_id": 677,
+    "front": "Why does skin cooling not replace laser safety eyewear?",
+    "back": "Cooling addresses skin comfort or surface protection; eyewear protects the eyes from the device's optical hazard. They serve different safety purposes.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 447,
+    "chapter": 9,
+    "source_question_id": 687,
+    "front": "Why should settings from one laser model not be copied automatically to another?",
+    "back": "Devices can differ in parameters, calibration, and instructions. Use the settings and safety guidance for the specific device and planned treatment.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 448,
+    "chapter": 9,
+    "source_question_id": 697,
+    "front": "How do cooling and topical anesthetic differ during an energy-based procedure?",
+    "back": "Cooling may improve comfort or protect the skin surface; topical anesthetic reduces pain sensation. They work differently and are not interchangeable safety measures.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 449,
+    "chapter": 9,
+    "source_question_id": 707,
+    "front": "How can laser spot size affect treatment?",
+    "back": "Spot size can influence coverage and penetration. It is one parameter among several, including wavelength and energy, that affect tissue interaction.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 450,
+    "chapter": 9,
+    "source_question_id": 737,
+    "front": "Why should the operator record the number of pulses and settings used during a laser procedure?",
+    "back": "Recording the treatment details supports continuity and later review of what was delivered. Document the site and other required parameters according to policy.",
+    "domain": "cosmetic_and_energy_based_procedures"
+  },
+  {
+    "id": 451,
+    "chapter": 10,
+    "source_question_id": 375,
+    "front": "What should guide the choice of a procedure code?",
+    "back": "Select the code that accurately describes the documented diagnosis and service performed. The record should support the code; payment amount is not a valid basis for choosing it.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 452,
+    "chapter": 10,
+    "source_question_id": 388,
+    "front": "What should the record include when a patient decides to defer a procedure?",
+    "back": "Document the discussion, the patient’s decision, and the agreed follow-up plan. The note should reflect what was actually discussed and decided.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 453,
+    "chapter": 10,
+    "source_question_id": 400,
+    "front": "How should clinical guidelines and a patient’s priorities be used when choosing a treatment plan?",
+    "back": "Use evidence-based guidance together with the patient’s circumstances and preferences. A guideline does not replace shared decision-making.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 454,
+    "chapter": 10,
+    "source_question_id": 509,
+    "front": "What does shared decision-making combine?",
+    "back": "It combines clinical evidence with the patient’s informed goals and preferences. The clinician explains reasonable options and their tradeoffs.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 455,
+    "chapter": 10,
+    "source_question_id": 829,
+    "front": "What should be considered when a patient’s goals may affect a treatment decision?",
+    "back": "Consider the patient’s goals together with clinical evidence, risks, and expected outcomes. Explain how the options fit the individual case.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 456,
+    "chapter": 10,
+    "source_question_id": 358,
+    "front": "How can a clinician make sure a procedure code is supported?",
+    "back": "Document the diagnosis, site, size, technique, and service actually performed as relevant to the procedure. The selected code should match that record.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 457,
+    "chapter": 10,
+    "source_question_id": 366,
+    "front": "How should a clinician use a treatment guideline when individual circumstances differ?",
+    "back": "Use the guideline as evidence-based support, then apply clinical judgment to the patient’s circumstances and discuss reasonable options.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 458,
+    "chapter": 10,
+    "source_question_id": 479,
+    "front": "Why should a patient’s work and daily activities be discussed when choosing a treatment?",
+    "back": "These priorities can affect which tradeoffs are acceptable to the patient. Consider them with the clinical evidence and risks during shared decision-making.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 459,
+    "chapter": 10,
+    "source_question_id": 489,
+    "front": "How should a clinician discuss prognosis when the evidence for a rare tumor is uncertain?",
+    "back": "Explain what is known, what remains uncertain, and the limits of the evidence in clear language. Avoid presenting an uncertain outcome as certain.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 460,
+    "chapter": 10,
+    "source_question_id": 519,
+    "front": "What information supports shared decisions when several treatment options are reasonable?",
+    "back": "Explain the available evidence, each option’s expected benefits and risks, relevant uncertainty, and how the options relate to the patient’s priorities.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 461,
+    "chapter": 10,
+    "source_question_id": 539,
+    "front": "What should a clinician do when a patient’s priorities differ from those reflected in a guideline population?",
+    "back": "Explain the recommendation and its evidence, then discuss how well it applies to this patient and what other reasonable options exist.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 462,
+    "chapter": 10,
+    "source_question_id": 579,
+    "front": "What should be documented when a treatment recommendation is made?",
+    "back": "Record the recommendation, relevant reasoning, the patient’s stated priorities, and the agreed plan. Documentation should reflect the actual discussion.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 463,
+    "chapter": 10,
+    "source_question_id": 609,
+    "front": "How should guideline recommendations be discussed for a complex lesion near a functional or cosmetic area?",
+    "back": "Explain the guidance alongside the clinical details and the patient’s concerns about function and appearance. Guidance informs the decision but does not replace individualized judgment.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 464,
+    "chapter": 10,
+    "source_question_id": 669,
+    "front": "What should be discussed when evidence for a rare skin cancer is uncertain?",
+    "back": "Explain the limits of the evidence and what remains uncertain before the patient chooses among treatment options.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 465,
+    "chapter": 10,
+    "source_question_id": 709,
+    "front": "How should a guideline’s preferred treatment be handled when a patient has a contraindication?",
+    "back": "Consider the contraindication and review reasonable alternatives. Apply guidance in light of the patient’s circumstances rather than following it mechanically.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 466,
+    "chapter": 10,
+    "source_question_id": 719,
+    "front": "How can difficulty attending follow-up visits affect treatment planning?",
+    "back": "It may affect which care options can be followed safely. Discuss the practical limitation and consider feasible alternatives that preserve appropriate monitoring.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 467,
+    "chapter": 10,
+    "source_question_id": 729,
+    "front": "Why should a clinician explain the reason for choosing one reasonable option over another?",
+    "back": "Explaining the rationale, expected benefits, risks, and tradeoffs helps the patient make an informed choice in light of personal goals.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 468,
+    "chapter": 10,
+    "source_question_id": 759,
+    "front": "How should a guideline recommendation be explained to a patient with different medical history or preferences?",
+    "back": "Explain the evidence and its limits, then relate the guidance to the patient’s history and preferences.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 469,
+    "chapter": 10,
+    "source_question_id": 779,
+    "front": "How should a clinician discuss patient goals when a guideline recommends one treatment?",
+    "back": "Explain the recommendation and discuss reasonable alternatives in the context of the patient’s goals. Guidance informs care but does not remove individualized discussion.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 470,
+    "chapter": 10,
+    "source_question_id": 789,
+    "front": "What should the medical record show after a treatment recommendation is discussed?",
+    "back": "Document the recommendation, relevant patient questions, the decision, and agreed next steps. Keep the record clear about what was proposed and chosen.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 471,
+    "chapter": 10,
+    "source_question_id": 799,
+    "front": "What should be documented when a patient defers a recommended procedure?",
+    "back": "Record the patient’s decision, the discussion of risks and alternatives, and the agreed follow-up plan.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 472,
+    "chapter": 10,
+    "source_question_id": 809,
+    "front": "How should a clinician explain uncertainty when the available evidence does not directly match a patient’s situation?",
+    "back": "Describe the evidence limits and the clinical reasoning in the patient’s context. Discuss reasonable options and what remains uncertain.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 473,
+    "chapter": 10,
+    "source_question_id": 881,
+    "front": "When may a guideline recommendation need to be reviewed again?",
+    "back": "Reconsider it when relevant new evidence or a change in the patient’s health could affect the decision. Check that the guidance still fits the clinical situation.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 474,
+    "chapter": 10,
+    "source_question_id": 901,
+    "front": "How should a clinician use a guideline when the patient falls outside the population it studied?",
+    "back": "Review the evidence and consider how the patient differs from the studied group. Adapt the decision to the individual context and explain uncertainty.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 475,
+    "chapter": 10,
+    "source_question_id": 911,
+    "front": "What should a clinician do when a guideline-supported treatment conflicts with an important patient goal?",
+    "back": "Discuss the evidence, risks, alternatives, and the patient’s goal. Use shared decision-making to choose a suitable plan.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 476,
+    "chapter": 10,
+    "source_question_id": 921,
+    "front": "Can two patients with the same diagnosis have different prognoses?",
+    "back": "Yes. Prognosis can vary with patient risk factors, disease features, and treatment context.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 477,
+    "chapter": 10,
+    "source_question_id": 931,
+    "front": "What should happen to a treatment plan when a new diagnosis changes the patient’s risk?",
+    "back": "Reassess the plan using current evidence and the new clinical context. A change in risk may affect which options are appropriate.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 478,
+    "chapter": 10,
+    "source_question_id": 951,
+    "front": "When should a shared treatment decision be revisited?",
+    "back": "Revisit it when the patient’s priorities, understanding, clinical facts, or available options change. Review the decision together.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 479,
+    "chapter": 10,
+    "source_question_id": 370,
+    "front": "Why might a complex or recurrent tumor benefit from multidisciplinary review?",
+    "back": "Input from relevant specialties can help coordinate the treatment plan, pathology review, and other care needs. The patient’s goals should remain part of the discussion.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 480,
+    "chapter": 10,
+    "source_question_id": 409,
+    "front": "How should a multidisciplinary discussion include a patient with complex skin cancer?",
+    "back": "Team input may help organize complex care, while the patient’s goals and concerns remain part of the plan.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 481,
+    "chapter": 10,
+    "source_question_id": 439,
+    "front": "When may coordination with a patient’s other clinicians help with a skin cancer plan?",
+    "back": "Coordinate care when other medical conditions could affect treatment safety or planning. Share only relevant information with the appropriate care team.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 482,
+    "chapter": 10,
+    "source_question_id": 459,
+    "front": "How should clinical guidance be used when a patient has a condition not represented in the usual scenario?",
+    "back": "Use the evidence as a guide, then consider how the patient’s circumstances differ. Explain the reasoning and discuss reasonable options.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 483,
+    "chapter": 10,
+    "source_question_id": 470,
+    "front": "When might a second opinion help a patient with complex skin cancer?",
+    "back": "It may help the patient understand reasonable options before choosing. It can be useful when the case is complex or more than one treatment is reasonable.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 484,
+    "chapter": 10,
+    "source_question_id": 529,
+    "front": "How should a clinician explain a treatment recommendation when evidence is limited?",
+    "back": "Explain what is known, what is uncertain, the reasonable options, and how the recommendation fits the patient’s goals.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 485,
+    "chapter": 10,
+    "source_question_id": 549,
+    "front": "What should be discussed when a recommended treatment conflicts with an important patient goal?",
+    "back": "Discuss expected benefits, risks, alternatives, uncertainty, and the patient’s goal. Use this information to support an informed choice.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 486,
+    "chapter": 10,
+    "source_question_id": 559,
+    "front": "Why document a treatment discussion after the clinician and patient have talked?",
+    "back": "The record supports continuity and shows the relevant reasoning and agreed plan. Document the discussion accurately.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 487,
+    "chapter": 10,
+    "source_question_id": 569,
+    "front": "Why may an evidence-based recommendation not fit every patient exactly?",
+    "back": "Guidelines are based on evidence from particular populations. Tumor features and patient circumstances can differ, so clinical judgment is needed.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 488,
+    "chapter": 10,
+    "source_question_id": 599,
+    "front": "How should treatment outcomes be described when research reports a range of results?",
+    "back": "Describe expected outcomes honestly, explain the range and relevant uncertainty, and avoid promising a result for an individual patient.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 489,
+    "chapter": 10,
+    "source_question_id": 619,
+    "front": "What should be discussed when a patient with a complex tumor asks about uncertainty and a second opinion?",
+    "back": "Explain what the evidence supports, where uncertainty remains, and what reasonable options or second-opinion pathways are available.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 490,
+    "chapter": 10,
+    "source_question_id": 629,
+    "front": "When may new pathology information require a treatment plan to be reconsidered?",
+    "back": "When the new information changes the clinical picture or risk assessment. Discuss how it affects the recommendation and available options.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 491,
+    "chapter": 10,
+    "source_question_id": 639,
+    "front": "Why might a new test result lead a clinician to reassess a treatment plan?",
+    "back": "It may change the estimate of tumor risk or other relevant facts. Review the result with the patient and reconsider the plan as needed.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 492,
+    "chapter": 10,
+    "source_question_id": 649,
+    "front": "What should a procedure note explain when several reconstruction options were considered?",
+    "back": "Document the selected method and the relevant clinical reasoning. This supports clear communication and continuity of care.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 493,
+    "chapter": 10,
+    "source_question_id": 659,
+    "front": "How can quality of life be included in a skin cancer treatment decision?",
+    "back": "Discuss quality of life and the patient’s goals alongside clinical evidence, tumor control, and procedural risks.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 494,
+    "chapter": 10,
+    "source_question_id": 699,
+    "front": "What three parts of a treatment decision should the medical record distinguish?",
+    "back": "Clearly distinguish the clinician’s recommendation, the patient’s decision, and the agreed plan. This helps the care team understand what occurred.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 495,
+    "chapter": 10,
+    "source_question_id": 769,
+    "front": "Why should a treatment discussion include what may happen if the patient chooses no treatment?",
+    "back": "The patient needs to understand reasonable alternatives and their likely tradeoffs. Observation may be an option when clinically appropriate.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 496,
+    "chapter": 10,
+    "source_question_id": 861,
+    "front": "Why should follow-up guidance be checked against the patient’s diagnosis and risk features?",
+    "back": "Recommendations may differ by diagnosis and risk. Use guidance that fits the specific clinical context rather than assuming one interval applies to everyone.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 497,
+    "chapter": 10,
+    "source_question_id": 871,
+    "front": "Does a published guideline guarantee an individual treatment outcome?",
+    "back": "No. Guidelines inform decisions but cannot guarantee an individual result. Explain how the recommendation applies to the patient and their circumstances.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 498,
+    "chapter": 10,
+    "source_question_id": 941,
+    "front": "What can a clinician discuss when a patient cannot attend the recommended follow-up schedule?",
+    "back": "Discuss feasible alternatives that preserve appropriate monitoring. The plan should account for the patient’s circumstances and clinical risk.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 499,
+    "chapter": 10,
+    "source_question_id": 961,
+    "front": "What factors can affect follow-up timing after skin cancer treatment?",
+    "back": "Follow-up can depend on the diagnosis, treatment, and patient’s risk. Use current guidance and individual circumstances to plan monitoring.",
+    "domain": "oncology_and_mohs_surgery"
+  },
+  {
+    "id": 500,
+    "chapter": 10,
+    "source_question_id": 971,
+    "front": "How should a clinician respond when access barriers make recommended follow-up difficult?",
+    "back": "Discuss feasible options that preserve the purpose of appropriate monitoring. Consider the patient’s circumstances and clinical risk.",
+    "domain": "oncology_and_mohs_surgery"
+  }
+]
